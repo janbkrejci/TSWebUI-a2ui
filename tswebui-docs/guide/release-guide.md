@@ -8,11 +8,22 @@ The export holds the packages, the showcase, the templates, these guides, the re
 
 Create `janbkrejci/TSWebUI-a2ui` on GitHub, public and empty: no README, no licence, no `.gitignore`. The first release creates its branch `main`.
 
-## Once: the npm token
+## Once: the trusted publisher
+
+`release.yml` publishes by npm trusted publishing: npm signs in with the OIDC identity of the GitHub workflow, and no token is stored anywhere. Trusted publishing needs npm 11.5.1 or later; Node 22 ships npm 10, so `release.yml` upgrades npm itself before it publishes.
 
 1. On npmjs.org, create the organisation `tswebui` if it does not exist yet. The packages are published under its scope `@tswebui`.
-2. On npmjs.org, create a granular access token that may publish the packages of the `@tswebui` organisation.
-3. In the public repository, under Settings → Secrets and variables → Actions, save it as `NPM_TOKEN`.
+2. A trusted publisher can only be set up for a package that already exists. The six packages exist. A new package is published once by hand with a token: `npm login`, then `npm publish <tarball> --access public` from a computer. Then add its trusted publisher as in step 3.
+3. For each package, add the trusted publisher. With a current npm 11 (`npm install -g npm@latest`), after `npm login` with two-factor authentication:
+
+   ```sh
+   for package in protocol schemas renderer catalog react agent; do
+     npm trust github "@tswebui/$package" --repo janbkrejci/TSWebUI-a2ui --file release.yml --allow-publish
+   done
+   ```
+
+   The same on npmjs.com: the package → Settings → Trusted publishing → GitHub Actions, repository `janbkrejci/TSWebUI-a2ui`, workflow `release.yml`, no environment.
+4. Recommended: then, in each package's Settings → Publishing access, choose **Require two-factor authentication and disallow tokens**, and delete the repository secret `NPM_TOKEN` if it exists.
 
 ## Once: the deploy key
 
@@ -60,7 +71,7 @@ In the public repository, under Settings → Pages, choose Source: **GitHub Acti
 6. The source repository's CI builds the packages and tries both templates as in step 4. Then it exports the public tree (`corepack pnpm kit:export <dir>` shows the same tree locally), commits it as "Release 0.2.0" on top of `main` of the public repository, tags the commit `v0.2.0` and pushes both with the deploy key. It refuses a version whose tag `v<version>` the public repository already has, and it never forces a push.
 7. In the public repository, the push starts three GitHub workflows:
    - `ci.yml` installs, runs `corepack pnpm verify` (lint, types, every package test, the catalog check), builds and packs the packages, tries both templates and builds the showcase. It also runs on every push and pull request.
-   - `release.yml`, on the tag `v0.2.0`, runs the checks of `ci.yml` and then publishes the six packages to npmjs.org with provenance (`NPM_TOKEN`). It skips a package whose version is already published.
+   - `release.yml`, on the tag `v0.2.0`, runs the checks of `ci.yml` and then publishes the six packages to npmjs.org with provenance (trusted publishing, no token). It skips a package whose version is already published.
    - `pages.yml`, on `main`, deploys the catalog, the showcase and the guides to GitHub Pages.
 
 ## Try the export locally
@@ -79,5 +90,6 @@ The folder must be empty or missing. The source repository's slow test does the 
 
 - The source repository's workflow failed before the push: nothing reached the public repository. Fix the cause and run the workflow again.
 - The public `release.yml` or `pages.yml` failed after the push: run the failed workflow again. The publish step skips the packages that are already published and never overwrites a version.
+- `release.yml` fails at publishing with a sign-in error (`ENEEDAUTH`, or a 404 on the publish): the package has no trusted publisher, or its repository or workflow differs from `janbkrejci/TSWebUI-a2ui` and `release.yml`. Fix the trusted publisher on npmjs.org, then run the workflow again; it skips the packages that are already published.
 
 Never move a tag whose version is published, not even in part: the packages would come from different commits. Release a new version instead.

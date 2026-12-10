@@ -1,12 +1,20 @@
 /** Publishing with the real npm client to the local registry. */
 import { execFileSync } from "node:child_process"
-import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs"
+import { chmodSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs"
+import { createServer } from "node:http"
+import type { AddressInfo } from "node:net"
 import { tmpdir } from "node:os"
 import { join } from "node:path"
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest"
 import type { KitPackage } from "./build.ts"
 import { KIT_VERSION, tarballOf } from "./pack.ts"
-import { changelogHasVersion, checkReleaseTag, npmrcFor, publishKit } from "./publish.ts"
+import {
+  changelogHasVersion,
+  checkReleaseTag,
+  npmrcFor,
+  publishKit,
+  publishNpmrc,
+} from "./publish.ts"
 import { type LocalRegistry, startRegistry } from "./registry.ts"
 
 let kitDir: string
@@ -41,6 +49,7 @@ describe("kit publish", { timeout: 60_000 }, () => {
   })
   afterEach(async () => {
     vi.restoreAllMocks()
+    vi.unstubAllEnvs()
     await registry.close()
     rmSync(kitDir, { recursive: true, force: true })
   })
@@ -79,6 +88,53 @@ describe("kit publish", { timeout: 60_000 }, () => {
         "",
       ].join("\n")
     )
+  })
+
+  it("signs in with a token, and without one leaves the sign-in to npm (trusted publishing)", () => {
+    const url = "https://registry.npmjs.org/"
+    expect(publishNpmrc(url, "x")).toBe(npmrcFor(url))
+    expect(publishNpmrc(url, undefined)).toBe("@tswebui:registry=https://registry.npmjs.org/\n")
+    expect(publishNpmrc(url, undefined)).not.toContain("_authToken")
+  })
+
+  it("publishes without a token through npm's own sign-in", async () => {
+    // The tarball comes from the real npm, before the fake one takes its place on PATH.
+    pack("protocol", "")
+    const bin = join(kitDir, "bin")
+    mkdirSync(bin)
+    const log = join(kitDir, "npm.log")
+    const npm = join(bin, "npm")
+    writeFileSync(
+      npm,
+      '#!/bin/sh\necho "args: $*" >> "$FAKE_NPM_LOG"\necho "token: \${KIT_REGISTRY_TOKEN:-none}" >> "$FAKE_NPM_LOG"\ncat "$NPM_CONFIG_USERCONFIG" >> "$FAKE_NPM_LOG"\n'
+    )
+    chmodSync(npm, 0o755)
+    vi.stubEnv("PATH", `${bin}:${process.env.PATH ?? ""}`)
+    vi.stubEnv("FAKE_NPM_LOG", log)
+    vi.stubEnv("KIT_REGISTRY_TOKEN", "inherited")
+
+    // npmjs.org reads public packages anonymously; this one answers that nothing is published.
+    const authorizations: (string | undefined)[] = []
+    const server = createServer((request, response) => {
+      authorizations.push(request.headers.authorization)
+      response.writeHead(404).end()
+    })
+    await new Promise<void>((listening) => server.listen(0, "127.0.0.1", listening))
+    const { port } = server.address() as AddressInfo
+    try {
+      const url = `http://127.0.0.1:${port}/`
+      expect(
+        await publishKit({ registry: url, packages: ["protocol"], kitDir, provenance: true })
+      ).toEqual({ published: ["protocol"], skipped: [] })
+    } finally {
+      await new Promise((closed) => server.close(closed))
+    }
+    expect(authorizations).toEqual([undefined])
+    const written = readFileSync(log, "utf8")
+    expect(written).toContain(`args: publish ${tarballOf("protocol", kitDir)} --provenance=true`)
+    expect(written).toContain(`@tswebui:registry=http://127.0.0.1:${port}/`)
+    expect(written).not.toContain("_authToken")
+    expect(written).toContain("token: none")
   })
 })
 

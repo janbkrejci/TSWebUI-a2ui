@@ -1,6 +1,7 @@
 # A version tag v<version>: the checks of ci.yml, then the six @tswebui packages to npmjs.org with
 # provenance. A version that is already published is skipped, so a failed run can be run again.
-# The secret NPM_TOKEN: tswebui-docs/guide/release-guide.md.
+# npm signs in through trusted publishing (OIDC), no token. The trusted publisher of each
+# package: tswebui-docs/guide/release-guide.md.
 name: release
 
 on:
@@ -25,6 +26,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version-file: .nvmrc
+      - name: npm for trusted publishing
+        run: |
+          npm install -g npm@^11.5.1
+          npm --version
       - name: corepack
         run: corepack enable
       - name: install
@@ -36,5 +41,4 @@ jobs:
       - name: publish to npmjs.org
         env:
           KIT_REGISTRY_URL: https://registry.npmjs.org/
-          KIT_REGISTRY_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: corepack pnpm kit:publish "$GITHUB_REF_NAME" --provenance

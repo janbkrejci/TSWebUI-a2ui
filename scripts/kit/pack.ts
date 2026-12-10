@@ -14,7 +14,7 @@ import { fileURLToPath } from "node:url"
 import { KIT_PACKAGES, type KitPackage, publicRootOf, ROOT } from "./build.ts"
 
 /** Version of every kit package (`packages/CHANGELOG.md` has the rules). */
-export const KIT_VERSION = "0.2.0"
+export const KIT_VERSION = "0.2.1"
 export const KIT_DIR: string = join(ROOT, "dist-kit")
 /** The public repository the packages are published from. */
 export const PUBLIC_REPO = "https://github.com/janbkrejci/TSWebUI-a2ui"

@@ -1,8 +1,10 @@
 /**
  * Publishes the tarballs of `pnpm kit:pack` to an npm registry:
- * `pnpm kit:publish v<version> [--provenance]`, with KIT_REGISTRY_URL and KIT_REGISTRY_TOKEN in the
- * environment. The public repository's `.github/workflows/release.yml` runs it on a version tag and
- * publishes to npmjs.org with provenance. A version that is already in the registry is skipped,
+ * `pnpm kit:publish v<version> [--provenance]`, with KIT_REGISTRY_URL in the environment. The public
+ * repository's `.github/workflows/release.yml` runs it on a version tag and publishes to npmjs.org
+ * with provenance by trusted publishing: there is no token, npm signs in itself through the OIDC
+ * identity of the workflow. KIT_REGISTRY_TOKEN is optional; with it the `.npmrc` signs in with the
+ * token (the rehearsal, a registry on the computer). A version that is already in the registry is skipped,
  * never overwritten, so a run that failed half way can be run again.
  */
 import { spawn } from "node:child_process"
@@ -24,6 +26,10 @@ export const scopeRegistry = (registry: string): string =>
 /** An `.npmrc` that signs in to `registry`; npm reads the token from the environment. */
 export const npmrcFor = (registry: string): string =>
   `${scopeRegistry(registry)}\n${normalize(registry).replace(/^https?:/, "")}:_authToken=\${KIT_REGISTRY_TOKEN}\n`
+
+/** The `.npmrc` of a publish: with a token it signs in, without one npm signs in itself (OIDC). */
+export const publishNpmrc = (registry: string, token: string | undefined): string =>
+  token ? npmrcFor(registry) : `${scopeRegistry(registry)}\n`
 
 /** Whether the changelog has the section of a released `version` (not only "Unreleased"). */
 export const changelogHasVersion = (changelog: string, version: string): boolean =>
@@ -52,9 +58,13 @@ export function run(
 }
 
 /** Whether the registry has this version. Only 404 means that the package is missing. */
-async function isPublished(registry: string, token: string, name: KitPackage): Promise<boolean> {
+async function isPublished(
+  registry: string,
+  token: string | undefined,
+  name: KitPackage
+): Promise<boolean> {
   const response = await fetch(`${registry}@tswebui%2f${name}`, {
-    headers: { authorization: `Bearer ${token}` },
+    headers: token ? { authorization: `Bearer ${token}` } : {},
   })
   if (response.status === 404) return false
   if (!response.ok) throw new Error(`${name}: the registry answered ${response.status}`)
@@ -64,7 +74,8 @@ async function isPublished(registry: string, token: string, name: KitPackage): P
 
 export interface PublishOptions {
   readonly registry: string
-  readonly token: string
+  /** The registry's token; without one npm signs in itself through OIDC (trusted publishing). */
+  readonly token?: string | undefined
   readonly packages?: readonly KitPackage[]
   readonly kitDir?: string
   /**
@@ -89,8 +100,10 @@ export async function publishKit({
   const cwd = mkdtempSync(join(tmpdir(), "kit-publish-"))
   try {
     const npmrc = join(cwd, "npmrc")
-    writeFileSync(npmrc, npmrcFor(registry))
-    const env = { ...process.env, NPM_CONFIG_USERCONFIG: npmrc, KIT_REGISTRY_TOKEN: token }
+    writeFileSync(npmrc, publishNpmrc(registry, token))
+    const env: NodeJS.ProcessEnv = { ...process.env, NPM_CONFIG_USERCONFIG: npmrc }
+    if (token) env.KIT_REGISTRY_TOKEN = token
+    else delete env.KIT_REGISTRY_TOKEN
     for (const name of packages) {
       if (await isPublished(registry, token, name)) {
         skipped.push(name)
@@ -137,8 +150,8 @@ async function main(): Promise<void> {
     allowPositionals: true,
   })
   checkReleaseTag(positionals[0], "v")
-  if (!registry || !token) throw new Error("set KIT_REGISTRY_URL and KIT_REGISTRY_TOKEN")
-  await publishKit({ registry, token, provenance: values.provenance })
+  if (!registry) throw new Error("set KIT_REGISTRY_URL")
+  await publishKit({ registry, token: token || undefined, provenance: values.provenance })
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

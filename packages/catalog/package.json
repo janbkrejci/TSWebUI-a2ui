@@ -1,6 +1,6 @@
 {
   "name": "@tswebui/catalog",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "description": "The TSWebUI component catalog for A2UI 1.0: React components, styles and the catalog snapshot.",
   "keywords": [

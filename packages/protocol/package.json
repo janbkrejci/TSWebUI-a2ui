@@ -1,6 +1,6 @@
 {
   "name": "@tswebui/protocol",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "description": "A2UI 1.0 protocol types, constants and message validation.",
   "keywords": [
