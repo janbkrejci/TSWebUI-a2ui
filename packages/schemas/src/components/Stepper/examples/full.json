@@ -1,0 +1,37 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "stepper",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "stepper",
+      "components": [
+        {
+          "id": "root",
+          "component": "Stepper",
+          "steps": [
+            { "title": "Cart", "description": "3 items" },
+            { "title": { "@path": "/order/stepTitle" }, "description": "Address and carrier" },
+            { "title": "Payment", "description": "Card or transfer" },
+            { "title": "Done", "description": "Order confirmation" }
+          ],
+          "active": { "@path": "/order/step" },
+          "@accessibility": { "label": "Order progress" }
+        }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "stepper",
+      "path": "/order",
+      "value": { "step": 2, "stepTitle": "Shipping" }
+    }
+  }
+]

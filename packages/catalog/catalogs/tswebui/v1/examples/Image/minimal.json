@@ -1,0 +1,22 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "image",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "image",
+      "components": [
+        {
+          "id": "root",
+          "component": "Image",
+          "url": "https://picsum.photos/id/10/600/400"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "imageupload",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "imageupload",
+      "components": [
+        {
+          "id": "root",
+          "component": "ImageUpload",
+          "label": "Photos",
+          "value": { "@path": "/photos" },
+          "multiple": true,
+          "maxSize": 5242880,
+          "maxFiles": 4,
+          "thumbnailSize": "lg",
+          "showDropZone": true,
+          "dropLabel": "Drop photos here or click to upload",
+          "addFileLabel": "Add photos",
+          "uploadUrl": "/api/uploads",
+          "required": true,
+          "disabled": false,
+          "readOnly": false,
+          "placeholder": "No photos yet",
+          "hint": "Up to 4 images, 5 MB each.",
+          "error": { "@path": "/errors/photos" },
+          "hideLabel": false,
+          "autofocus": false,
+          "@checks": [
+            {
+              "condition": {
+                "@call": "length",
+                "args": { "value": { "@path": "/photos" }, "min": 1 }
+              },
+              "message": "Add at least one photo."
+            }
+          ],
+          "changeAction": {
+            "event": { "name": "photosChanged", "context": { "field": "photos" } }
+          },
+          "enterBehavior": "none",
+          "enterAction": { "event": { "name": "photosEnter" } },
+          "escapeAction": { "event": { "name": "photosEscape" } },
+          "excludeFromSubmit": false,
+          "visible": true
+        }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "imageupload",
+      "path": "/",
+      "value": {
+        "photos": [
+          {
+            "id": "i1",
+            "name": "beach.svg",
+            "size": 245760,
+            "type": "image/svg+xml",
+            "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'%3E%3Crect width='4' height='3' fill='%2338bdf8'/%3E%3Crect y='2' width='4' height='1' fill='%23fcd34d'/%3E%3C/svg%3E"
+          },
+          {
+            "id": "i2",
+            "name": "forest.svg",
+            "size": 512000,
+            "type": "image/svg+xml",
+            "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'%3E%3Crect width='4' height='3' fill='%2314532d'/%3E%3Cpath d='M0 3 2 0 4 3z' fill='%2322c55e'/%3E%3C/svg%3E"
+          }
+        ],
+        "errors": {}
+      }
+    }
+  }
+]

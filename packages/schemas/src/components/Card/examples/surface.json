@@ -1,0 +1,53 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "card",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "card",
+      "components": [
+        { "id": "root", "component": "Column", "children": ["summary", "orders", "note"] },
+        {
+          "id": "summary",
+          "component": "Card",
+          "variant": "surface",
+          "title": "Revenue",
+          "child": "summaryText"
+        },
+        { "id": "summaryText", "component": "Text", "text": "Revenue grew by 12 % this month." },
+        {
+          "id": "orders",
+          "component": "Card",
+          "variant": "surface",
+          "padding": "none",
+          "title": "Orders",
+          "child": "ordersTable"
+        },
+        {
+          "id": "ordersTable",
+          "component": "Table",
+          "columns": [{ "key": "name", "title": "Customer" }, { "key": "city", "title": "City" }],
+          "rows": { "@path": "/rows" }
+        },
+        { "id": "note", "component": "Card", "title": "A separate note", "child": "noteText" },
+        { "id": "noteText", "component": "Text", "text": "A bordered card stands apart." }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "card",
+      "path": "/rows",
+      "value": [
+        { "id": 1, "name": "Alice", "city": "Prague" },
+        { "id": 2, "name": "Bob", "city": "Brno" }
+      ]
+    }
+  }
+]

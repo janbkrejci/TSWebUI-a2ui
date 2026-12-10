@@ -1,0 +1,88 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "popover",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "popover",
+      "components": [
+        {
+          "id": "root",
+          "component": "Popover",
+          "label": "Filter",
+          "icon": "filter",
+          "count": { "@path": "/filter/count" },
+          "variant": "outline",
+          "content": "form",
+          "open": { "@path": "/filter/open" },
+          "closeAction": { "event": { "name": "filterClosed" } },
+          "align": "start",
+          "width": 480,
+          "@accessibility": { "label": "Filter conditions" }
+        },
+        {
+          "id": "form",
+          "component": "Column",
+          "children": ["attribute", "condition", "since", "add"]
+        },
+        {
+          "id": "attribute",
+          "component": "Select",
+          "label": "Attribute",
+          "options": ["State", "Customer", "Created"],
+          "value": { "@path": "/filter/attribute" }
+        },
+        {
+          "id": "condition",
+          "component": "Combobox",
+          "label": "Condition",
+          "options": ["is", "is not", "contains"],
+          "value": { "@path": "/filter/condition" }
+        },
+        {
+          "id": "since",
+          "component": "DateTimeInput",
+          "label": "Since",
+          "value": { "@path": "/filter/since" }
+        },
+        {
+          "id": "add",
+          "component": "Button",
+          "child": "addLabel",
+          "variant": "primary",
+          "action": {
+            "event": {
+              "name": "addCondition",
+              "context": {
+                "attribute": { "@path": "/filter/attribute" },
+                "condition": { "@path": "/filter/condition" }
+              }
+            }
+          }
+        },
+        { "id": "addLabel", "component": "Text", "text": "Add" }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "popover",
+      "path": "/",
+      "value": {
+        "filter": {
+          "count": 2,
+          "open": false,
+          "attribute": "State",
+          "condition": "is",
+          "since": ""
+        }
+      }
+    }
+  }
+]

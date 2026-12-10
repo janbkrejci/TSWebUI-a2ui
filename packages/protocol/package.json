@@ -1,0 +1,40 @@
+{
+  "name": "@tswebui/protocol",
+  "version": "0.2.0",
+  "private": true,
+  "description": "A2UI 1.0 protocol types, constants and message validation.",
+  "keywords": [
+    "a2ui",
+    "tswebui",
+    "generative-ui",
+    "agent-ui",
+    "protocol",
+    "json-schema",
+    "validation"
+  ],
+  "license": "Apache-2.0",
+  "author": "Jan B. Krejčí",
+  "homepage": "https://github.com/janbkrejci/TSWebUI-a2ui/tree/main/packages/protocol#readme",
+  "bugs": {
+    "url": "https://github.com/janbkrejci/TSWebUI-a2ui/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/janbkrejci/TSWebUI-a2ui.git",
+    "directory": "packages/protocol"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*.ts"
+  },
+  "dependencies": {
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1",
+    "yaml": "2.9.1"
+  }
+}

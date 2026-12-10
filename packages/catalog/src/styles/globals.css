@@ -1,0 +1,189 @@
+/*
+ * Library stylesheet (Tailwind 4, CSS-first). Ported from TSWebUI-shadcn src/app/globals.css.
+ * Token values live in ./tokens.css; this file maps them to Tailwind theme utilities.
+ * Geist fonts are self-hosted via fontsource (replaces next/font).
+ */
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/geist-mono";
+@import "./tokens.css";
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-overlay: var(--overlay);
+  --color-canvas: var(--canvas);
+  --color-canvas-foreground: var(--canvas-foreground);
+  --color-surface: var(--surface);
+  --color-surface-foreground: var(--surface-foreground);
+  --color-topbar: var(--topbar);
+  --color-topbar-foreground: var(--topbar-foreground);
+  --color-divider: var(--divider);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-chart-6: var(--chart-6);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-muted-foreground: var(--sidebar-muted-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* The same names on both sides: the utilities read the tokens, which win over the theme's own. */
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  --font-weight-heading: var(--font-weight-heading);
+  --font-weight-label: var(--font-weight-label);
+
+  --shadow-xs: var(--shadow-xs);
+  --shadow-sm: var(--shadow-sm);
+  --shadow-md: var(--shadow-md);
+  --shadow-lg: var(--shadow-lg);
+
+  /* h-control, size-control-sm, ...: the heights of the controls (names also in lib/cn.ts). None is
+     under 24px, the smallest target of WCAG 2.5.8. */
+  --spacing-control: var(--control-height);
+  --spacing-control-xs: max(1.5rem, calc(var(--control-height) - 0.75rem));
+  --spacing-control-compact: max(1.5rem, calc(var(--control-height) - 0.5rem));
+  --spacing-control-sm: calc(var(--control-height) - 0.25rem);
+  --spacing-control-lg: calc(var(--control-height) + 0.25rem);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+
+  /* Opacity only, unlike animate-in and animate-out of tw-animate-css, which transform. */
+  --animate-fade-in: fade-in 200ms ease;
+  --animate-fade-out: fade-out 200ms ease;
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+  }
+  @keyframes fade-out {
+    to {
+      opacity: 0;
+    }
+  }
+
+  /* z-window, z-modal, z-popover, z-toast utilities (RF10). */
+  --z-index-window: var(--z-window);
+  --z-index-modal: var(--z-modal);
+  --z-index-popover: var(--z-popover);
+  --z-index-toast: var(--z-toast);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
+
+/*
+ * Markdown: the typography plugin's greys and heading weights, from the tokens. Unlayered, so that
+ * they win over the plugin's.
+ */
+.prose {
+  --tw-prose-body: color-mix(in oklab, var(--foreground) 73%, var(--background));
+  --tw-prose-headings: var(--foreground);
+  --tw-prose-lead: var(--tw-prose-body);
+  --tw-prose-links: var(--foreground);
+  --tw-prose-bold: var(--foreground);
+  --tw-prose-counters: var(--muted-foreground);
+  --tw-prose-bullets: color-mix(in oklab, var(--foreground) 15%, var(--background));
+  --tw-prose-hr: var(--border);
+  --tw-prose-quotes: var(--foreground);
+  --tw-prose-quote-borders: var(--border);
+  --tw-prose-captions: var(--muted-foreground);
+  --tw-prose-kbd: var(--foreground);
+  --tw-prose-kbd-shadows: color-mix(in oklab, var(--foreground) 10%, transparent);
+  --tw-prose-code: var(--foreground);
+  --tw-prose-pre-code: var(--background);
+  --tw-prose-pre-bg: color-mix(in oklab, var(--foreground) 84%, var(--background));
+  --tw-prose-th-borders: var(--border);
+  --tw-prose-td-borders: var(--border);
+}
+
+.dark .prose {
+  --tw-prose-body: color-mix(in oklab, var(--foreground) 87%, var(--background));
+  --tw-prose-bullets: color-mix(in oklab, var(--foreground) 36%, var(--background));
+  --tw-prose-pre-code: var(--tw-prose-body);
+  --tw-prose-pre-bg: color-mix(in oklab, var(--overlay) 50%, transparent);
+}
+
+.prose :where(h1) {
+  font-weight: calc(var(--font-weight-heading) + 200);
+}
+
+.prose :where(h2) {
+  font-weight: calc(var(--font-weight-heading) + 100);
+}
+
+.prose :where(h3, h4) {
+  font-weight: var(--font-weight-heading);
+}
+
+/* Inline code has a background; the plugin would put it between backticks. */
+.prose :not(pre) > code {
+  border-radius: var(--radius-sm);
+  background-color: var(--muted);
+  padding: 0.125em 0.3em;
+}
+
+.prose :not(pre) > code::before,
+.prose :not(pre) > code::after {
+  content: none;
+}
+
+/* Hide scrollbar but keep scroll functionality - fallback class */
+.scrollbar-hidden {
+  -ms-overflow-style: none !important;
+  scrollbar-width: none !important;
+}
+
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}

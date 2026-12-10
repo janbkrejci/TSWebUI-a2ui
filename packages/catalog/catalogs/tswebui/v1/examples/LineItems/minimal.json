@@ -1,0 +1,52 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "lineItems",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "lineItems",
+      "components": [
+        {
+          "id": "root",
+          "component": "LineItems",
+          "label": "Items",
+          "value": {
+            "@path": "/lines"
+          },
+          "columns": [
+            {
+              "key": "name",
+              "title": "Name",
+              "type": "text"
+            },
+            {
+              "key": "qty",
+              "title": "Quantity",
+              "type": "number"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "lineItems",
+      "path": "/",
+      "value": {
+        "lines": [
+          {
+            "name": "Consulting",
+            "qty": 2
+          }
+        ]
+      }
+    }
+  }
+]

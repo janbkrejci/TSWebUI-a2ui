@@ -1,0 +1,103 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "toolbar",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "toolbar",
+      "components": [
+        {
+          "id": "root",
+          "component": "Toolbar",
+          "children": [
+            "preset",
+            "presetMenu"
+          ],
+          "end": [
+            "export"
+          ],
+          "search": {
+            "@path": "/list/search"
+          },
+          "searchPlaceholder": "Search orders…",
+          "searchAction": {
+            "event": {
+              "name": "search",
+              "context": {
+                "list": "orders"
+              }
+            }
+          },
+          "@accessibility": {
+            "label": "Orders toolbar"
+          }
+        },
+        {
+          "id": "preset",
+          "component": "Select",
+          "label": "Saved filter",
+          "hideLabel": true,
+          "options": [
+            "All orders",
+            "My orders",
+            "Overdue"
+          ],
+          "value": {
+            "@path": "/list/preset"
+          }
+        },
+        {
+          "id": "presetMenu",
+          "component": "Button",
+          "child": "presetMenuIcon",
+          "size": "icon",
+          "tooltip": "Filter menu",
+          "action": {
+            "event": {
+              "name": "presetMenu"
+            }
+          }
+        },
+        {
+          "id": "presetMenuIcon",
+          "component": "Icon",
+          "name": "moreHoriz"
+        },
+        {
+          "id": "export",
+          "component": "Button",
+          "child": "exportLabel",
+          "variant": "outline",
+          "action": {
+            "event": {
+              "name": "export"
+            }
+          }
+        },
+        {
+          "id": "exportLabel",
+          "component": "Text",
+          "text": "Export"
+        }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "toolbar",
+      "path": "/",
+      "value": {
+        "list": {
+          "search": "",
+          "preset": "All orders"
+        }
+      }
+    }
+  }
+]

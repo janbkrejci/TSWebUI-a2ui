@@ -1,0 +1,32 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "divider",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "divider",
+      "components": [
+        {
+          "id": "root",
+          "component": "Divider",
+          "axis": "horizontal",
+          "label": { "@path": "/section/title" },
+          "labelAlign": "start"
+        }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "divider",
+      "path": "/",
+      "value": { "section": { "title": "Billing address" } }
+    }
+  }
+]

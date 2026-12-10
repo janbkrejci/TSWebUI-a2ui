@@ -1,0 +1,44 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "filterChips",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "filterChips",
+      "components": [
+        {
+          "id": "root",
+          "component": "FilterChips",
+          "items": {
+            "@path": "/filters"
+          },
+          "removeAction": {
+            "event": {
+              "name": "removeFilter"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "filterChips",
+      "path": "/",
+      "value": {
+        "filters": [
+          {
+            "value": "state",
+            "label": "State: Draft"
+          }
+        ]
+      }
+    }
+  }
+]

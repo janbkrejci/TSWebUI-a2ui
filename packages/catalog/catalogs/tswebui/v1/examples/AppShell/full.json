@@ -1,0 +1,167 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "app-shell",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "app-shell",
+      "components": [
+        {
+          "id": "root",
+          "component": "AppShell",
+          "content": "main",
+          "topBar": "top",
+          "sidebar": "nav",
+          "windows": [
+            "notice"
+          ],
+          "sidebarOpen": {
+            "@path": "/ui/sidebarOpen"
+          },
+          "sidebarCollapsed": {
+            "@path": "/ui/sidebarCollapsed"
+          },
+          "mobileBreakpoint": 768,
+          "sidebarWidth": "16rem",
+          "collapsedWidth": "4rem",
+          "sidePanel": "agent",
+          "sidePanelOpen": {
+            "@path": "/ui/agentOpen"
+          },
+          "sidePanelWidth": {
+            "@path": "/ui/agentWidth"
+          }
+        },
+        {
+          "id": "top",
+          "component": "TopBar",
+          "title": "TSWebUI",
+          "logo": {
+            "icon": "layers"
+          },
+          "showSidebarTrigger": true
+        },
+        {
+          "id": "nav",
+          "component": "Sidebar",
+          "items": [
+            {
+              "id": "dashboard",
+              "label": "Dashboard",
+              "icon": "dashboard"
+            },
+            {
+              "id": "orders",
+              "label": "Orders",
+              "icon": "shoppingCart"
+            },
+            {
+              "id": "customers",
+              "label": "Customers",
+              "icon": "group"
+            }
+          ],
+          "activeItem": "dashboard",
+          "navigateAction": {
+            "event": {
+              "name": "navigate"
+            }
+          }
+        },
+        {
+          "id": "main",
+          "component": "Column",
+          "children": [
+            "heading",
+            "intro",
+            "toggles"
+          ]
+        },
+        {
+          "id": "heading",
+          "component": "Text",
+          "text": "## Dashboard"
+        },
+        {
+          "id": "intro",
+          "component": "Text",
+          "text": "Welcome back."
+        },
+        {
+          "id": "toggles",
+          "component": "Row",
+          "children": [
+            "showAgent",
+            "showNotice"
+          ]
+        },
+        {
+          "id": "showAgent",
+          "component": "Switch",
+          "label": "Side panel",
+          "value": {
+            "@path": "/ui/agentOpen"
+          }
+        },
+        {
+          "id": "showNotice",
+          "component": "Switch",
+          "label": "Window",
+          "value": {
+            "@path": "/ui/noticeOpen"
+          }
+        },
+        {
+          "id": "notice",
+          "component": "Window",
+          "title": "Release notes",
+          "open": {
+            "@path": "/ui/noticeOpen"
+          },
+          "x": 16,
+          "y": 240,
+          "width": 360,
+          "height": 160,
+          "child": "noticeText"
+        },
+        {
+          "id": "noticeText",
+          "component": "Text",
+          "text": "Orders can be exported."
+        },
+        {
+          "id": "agent",
+          "component": "Card",
+          "title": "Agent",
+          "child": "agentText"
+        },
+        {
+          "id": "agentText",
+          "component": "Text",
+          "text": "How can I help?"
+        }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "app-shell",
+      "path": "/",
+      "value": {
+        "ui": {
+          "sidebarOpen": true,
+          "sidebarCollapsed": false,
+          "agentOpen": true,
+          "agentWidth": "18rem",
+          "noticeOpen": true
+        }
+      }
+    }
+  }
+]

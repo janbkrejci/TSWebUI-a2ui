@@ -1,0 +1,155 @@
+/*
+ * Design tokens (CSS custom properties) for light (:root) and dark (.dark) themes.
+ * Ported from TSWebUI-shadcn src/app/globals.css (shadcn "neutral" base colour).
+ * success / warning / info (+ -foreground) replace the hard-coded TSWebUI colours
+ * (.btn-success, .btn-warning, .btn-primary, infobox, process button group, window
+ * traffic lights) with tokens (X9, fixes TSWebUI R5).
+ * Deviations from shadcn neutral for WCAG AA (contrast >= 4.5 for every X / X-foreground
+ * pair and for --muted-foreground on background, card, muted, secondary and accent, in
+ * both themes; checked by styles.test.ts): light --muted-foreground is oklch(0.5 0 0)
+ * instead of 0.556, and dark --destructive-foreground is oklch(0.145 0 0) instead of white.
+ * Tone colours (destructive, success, warning, info) are also used as text: on background,
+ * card, popover and muted, and on their own 10% and 15% tints (soft badges, alerts, chips).
+ * They must reach >= 4.5 there too (styles.test.ts "tone as text"), so they deviate:
+ * light --destructive oklch(0.48 0.2 27.5) instead of 0.577, --success 0.448 instead of
+ * 0.527, --info 0.488 instead of 0.546, and --warning is a dark amber oklch(0.473 0.137
+ * 46.201) with white --warning-foreground (shadcn-style amber 0.769 is 2.1:1 on white);
+ * dark --destructive oklch(0.74 0.17 22.216) and --info oklch(0.73 0.15 254.624).
+ *
+ * Surfaces: --canvas is the page background behind the work
+ * (AppShell content), --surface the plain work surface on it (tables, forms, board columns, a Card of
+ * variant "surface"), --topbar the TopBar and --sidebar the Sidebar, each with its -foreground;
+ * --divider is the line between them (may be translucent). Canvas and surface always differ.
+ *
+ * The whole look of the components comes from these tokens, read at runtime (KD2). Keep this file
+ * out of cascade layers: the theme of globals.css also declares --font-*, --font-weight-* and
+ * --shadow-*, as references to themselves in `@layer theme`, and only unlayered values win there.
+ */
+
+:root {
+  --radius: 0.625rem;
+
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono Variable", ui-monospace, SFMono-Regular, monospace;
+  --font-weight-heading: 600;
+  --font-weight-label: 500;
+
+  /* Buttons, inputs and the like; the smaller and larger sizes derive from it (globals.css). */
+  --control-height: 2.25rem;
+
+  /* One step of the spacing scale: Tailwind's p-4, gap-2, ... are multiples of it (a skin's
+     shape.spacing, 3 to 6 px). */
+  --spacing: 0.25rem;
+
+  /* They stand in a list of shadows, where `none` is invalid: no shadow is `0 0 #0000`. */
+  --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+
+  /* Layer stacking order (RF10): window < modal < popover < toast. */
+  --z-window: 40;
+  --z-modal: 50;
+  --z-popover: 60;
+  --z-toast: 70;
+
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.5 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.48 0.2 27.5);
+  --destructive-foreground: oklch(1 0 0);
+  --success: oklch(0.448 0.119 151.328);
+  --success-foreground: oklch(0.985 0 0);
+  --warning: oklch(0.473 0.137 46.201);
+  --warning-foreground: oklch(0.985 0 0);
+  --info: oklch(0.488 0.243 264.376);
+  --info-foreground: oklch(0.985 0 0);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --overlay: oklch(0 0 0);
+  --canvas: oklch(0.965 0 0);
+  --canvas-foreground: oklch(0.145 0 0);
+  --surface: oklch(1 0 0);
+  --surface-foreground: oklch(0.145 0 0);
+  --topbar: oklch(1 0 0);
+  --topbar-foreground: oklch(0.145 0 0);
+  --divider: oklch(0.922 0 0);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.646 0.222 41.116);
+  --chart-4: oklch(0.398 0.07 227.392);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --chart-6: oklch(0.558 0.288 302.321);
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-muted-foreground: oklch(0.5 0 0);
+  --sidebar-primary: oklch(0.97 0 0);
+  --sidebar-primary-foreground: oklch(0.205 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.74 0.17 22.216);
+  --destructive-foreground: oklch(0.145 0 0);
+  --success: oklch(0.696 0.17 162.48);
+  --success-foreground: oklch(0.145 0 0);
+  --warning: oklch(0.828 0.189 84.429);
+  --warning-foreground: oklch(0.205 0 0);
+  --info: oklch(0.73 0.15 254.624);
+  --info-foreground: oklch(0.145 0 0);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --overlay: oklch(0 0 0);
+  --canvas: oklch(0.145 0 0);
+  --canvas-foreground: oklch(0.985 0 0);
+  --surface: oklch(0.205 0 0);
+  --surface-foreground: oklch(0.985 0 0);
+  --topbar: oklch(0.18 0 0);
+  --topbar-foreground: oklch(0.985 0 0);
+  --divider: oklch(1 0 0 / 10%);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --chart-6: oklch(0.715 0.143 215.221);
+  --sidebar: oklch(0.18 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-muted-foreground: oklch(0.708 0 0);
+  --sidebar-primary: oklch(0.269 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}

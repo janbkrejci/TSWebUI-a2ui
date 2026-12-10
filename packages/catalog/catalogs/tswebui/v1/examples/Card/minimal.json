@@ -1,0 +1,27 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "card",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "card",
+      "components": [
+        {
+          "id": "root",
+          "component": "Card",
+          "child": "body"
+        },
+        {
+          "id": "body",
+          "component": "Text",
+          "text": "Card body"
+        }
+      ]
+    }
+  }
+]

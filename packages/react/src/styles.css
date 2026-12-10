@@ -1,0 +1,12 @@
+/*
+ * Entry of the precompiled stylesheet `@tswebui/react/styles.css` (D40): the catalog design
+ * tokens and base styles plus every class used by the catalog, renderer and frontend sources.
+ * Class names in tests do not count: nothing shown uses them.
+ */
+@import "@tswebui/catalog/styles/globals.css";
+@source "../../catalog/src";
+@source "../../renderer/src";
+@source ".";
+@source not "../../catalog/src/**/*.test.{ts,tsx}";
+@source not "../../renderer/src/**/*.test.{ts,tsx}";
+@source not "./**/*.test.{ts,tsx}";

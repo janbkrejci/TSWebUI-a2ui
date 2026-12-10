@@ -1,0 +1,60 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "select",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "select",
+      "components": [
+        {
+          "id": "root",
+          "component": "Select",
+          "label": "Choice",
+          "options": [
+            { "label": "One", "value": 1 },
+            { "label": "Yes", "value": true, "description": "Boolean option" },
+            { "label": "Text", "value": "text" },
+            { "label": "Retired", "value": "old", "disabled": true }
+          ],
+          "value": { "@path": "/choice" },
+          "placeholder": "Pick one...",
+          "clearable": true,
+          "required": true,
+          "disabled": false,
+          "readOnly": false,
+          "hint": "Numbers and booleans keep their type.",
+          "error": { "@path": "/errors/choice" },
+          "hideLabel": false,
+          "autofocus": false,
+          "@checks": [
+            {
+              "condition": { "@call": "required", "args": { "value": { "@path": "/choice" } } },
+              "message": "Pick a choice."
+            }
+          ],
+          "changeAction": {
+            "event": { "name": "choiceChanged", "context": { "field": "choice" } }
+          },
+          "enterBehavior": "none",
+          "enterAction": { "event": { "name": "choiceEnter" } },
+          "escapeAction": { "event": { "name": "choiceEscape" } },
+          "excludeFromSubmit": false,
+          "visible": true
+        }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "select",
+      "path": "/",
+      "value": { "choice": 1, "errors": {} }
+    }
+  }
+]

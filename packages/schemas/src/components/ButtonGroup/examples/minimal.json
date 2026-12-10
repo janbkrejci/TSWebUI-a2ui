@@ -1,0 +1,18 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "button-group",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "button-group",
+      "components": [
+        { "id": "root", "component": "ButtonGroup", "options": ["Day", "Week", "Month"] }
+      ]
+    }
+  }
+]

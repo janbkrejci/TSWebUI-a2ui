@@ -1,0 +1,86 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "moneyField",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "moneyField",
+      "components": [
+        { "id": "root", "component": "Column", "children": ["price", "deposit", "total", "fee"] },
+        {
+          "id": "price",
+          "component": "MoneyField",
+          "label": "Price",
+          "value": { "@path": "/order/price" },
+          "currencies": ["CZK", "EUR", "USD"],
+          "defaultCurrency": "CZK",
+          "scale": 2,
+          "min": 0,
+          "max": 1000000,
+          "required": true,
+          "placeholder": "0,00",
+          "hint": "An exact amount; you can type 2*499.90.",
+          "selectAllOnFocus": true,
+          "changeAction": { "event": { "name": "priceChanged", "context": { "field": "price" } } },
+          "enterBehavior": "next",
+          "@checks": [
+            {
+              "condition": {
+                "@call": "required",
+                "args": { "value": { "@path": "/order/price/amount" } }
+              },
+              "message": "Enter the price."
+            }
+          ]
+        },
+        {
+          "id": "deposit",
+          "component": "MoneyField",
+          "label": "Deposit",
+          "value": { "@path": "/order/deposit" },
+          "currencies": ["EUR"],
+          "scale": 0,
+          "error": { "@path": "/errors/deposit" }
+        },
+        {
+          "id": "total",
+          "component": "MoneyField",
+          "label": "Total",
+          "value": { "@path": "/order/total" },
+          "readOnly": true,
+          "excludeFromSubmit": true
+        },
+        {
+          "id": "fee",
+          "component": "MoneyField",
+          "label": "Fee",
+          "value": { "@path": "/order/fee" },
+          "currencies": ["CZK", "EUR"],
+          "hideLabel": true,
+          "disabled": true
+        }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "moneyField",
+      "path": "/",
+      "value": {
+        "order": {
+          "price": { "amount": "1234.50", "currency": "CZK" },
+          "deposit": { "amount": "500", "currency": "EUR" },
+          "total": { "amount": "1234.50", "currency": "CZK" },
+          "fee": { "amount": "25.00", "currency": "EUR" }
+        },
+        "errors": {}
+      }
+    }
+  }
+]

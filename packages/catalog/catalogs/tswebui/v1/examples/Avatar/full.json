@@ -1,0 +1,44 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "avatar",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "avatar",
+      "components": [
+        {
+          "id": "root",
+          "component": "Avatar",
+          "name": {
+            "@path": "/user/name"
+          },
+          "src": {
+            "@path": "/user/photo"
+          },
+          "size": "lg",
+          "@accessibility": {
+            "label": "Profile photo"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "avatar",
+      "path": "/",
+      "value": {
+        "user": {
+          "name": "Jan Novák",
+          "photo": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Crect width='8' height='8' fill='%2338bdf8'/%3E%3Ccircle cx='4' cy='3' r='1.6' fill='%23fde68a'/%3E%3Cpath d='M1 8a3 3 0 0 1 6 0z' fill='%231e3a8a'/%3E%3C/svg%3E"
+        }
+      }
+    }
+  }
+]

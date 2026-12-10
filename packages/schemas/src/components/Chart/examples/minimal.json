@@ -1,0 +1,18 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "chart",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "chart",
+      "components": [
+        { "id": "root", "component": "Chart", "series": [{ "data": [3, 5, 4, 7, 6] }] }
+      ]
+    }
+  }
+]

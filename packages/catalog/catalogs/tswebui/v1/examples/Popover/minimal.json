@@ -1,0 +1,28 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "popover",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "popover",
+      "components": [
+        {
+          "id": "root",
+          "component": "Popover",
+          "label": "Details",
+          "content": "body"
+        },
+        {
+          "id": "body",
+          "component": "Text",
+          "text": "Order #1024, 3 items"
+        }
+      ]
+    }
+  }
+]

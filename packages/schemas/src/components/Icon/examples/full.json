@@ -1,0 +1,41 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "icon",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "icon",
+      "components": [
+        { "id": "root", "component": "Row", "children": ["status", "custom"] },
+        {
+          "id": "status",
+          "component": "Icon",
+          "name": { "@path": "/status/icon" },
+          "size": "md",
+          "tone": "success",
+          "@accessibility": { "label": "Saved" }
+        },
+        {
+          "id": "custom",
+          "component": "Icon",
+          "name": { "svgPath": { "@path": "/status/svgPath" } },
+          "size": "sm",
+          "tone": "muted"
+        }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "icon",
+      "path": "/",
+      "value": { "status": { "icon": "checkCircle", "svgPath": "M12 2 2 22h20L12 2z" } }
+    }
+  }
+]

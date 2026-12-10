@@ -1,0 +1,4 @@
+{
+  "actions.yaml#test_action_direct_name_shorthand": "D1: zkrácený tvar {name, context} (Omnibus/v0.8 dialekt) se nepodporuje; Action je jen event nebo functionCall",
+  "actions.yaml#test_action_function_call_execution_error": "selhání lokální funkce hlásí renderer kódem FUNCTION_ERROR, ne EXECUTION_ERROR"
+}

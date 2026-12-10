@@ -1,0 +1,22 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "alert",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "alert",
+      "components": [
+        {
+          "id": "root",
+          "component": "Alert",
+          "text": "The report is ready."
+        }
+      ]
+    }
+  }
+]

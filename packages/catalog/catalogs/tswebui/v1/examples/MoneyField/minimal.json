@@ -1,0 +1,25 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "moneyField",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "moneyField",
+      "components": [
+        {
+          "id": "root",
+          "component": "MoneyField",
+          "label": "Price",
+          "value": {
+            "@path": "/price"
+          }
+        }
+      ]
+    }
+  }
+]

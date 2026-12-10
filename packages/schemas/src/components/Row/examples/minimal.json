@@ -1,0 +1,20 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "row",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "row",
+      "components": [
+        { "id": "root", "component": "Row", "children": ["a", "b"] },
+        { "id": "a", "component": "Text", "text": "Left" },
+        { "id": "b", "component": "Text", "text": "Right" }
+      ]
+    }
+  }
+]

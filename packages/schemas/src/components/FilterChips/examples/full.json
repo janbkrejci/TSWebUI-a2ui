@@ -1,0 +1,40 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "filterChips",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "filterChips",
+      "components": [
+        {
+          "id": "root",
+          "component": "FilterChips",
+          "items": { "@path": "/filters" },
+          "removeAction": { "event": { "name": "removeFilter", "context": { "list": "orders" } } },
+          "clearAction": { "event": { "name": "clearFilters", "context": { "list": "orders" } } },
+          "clearLabel": "Remove all conditions",
+          "@accessibility": { "label": "Active order filters" }
+        }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "filterChips",
+      "path": "/",
+      "value": {
+        "filters": [
+          { "value": 0, "label": "State: Draft", "tone": "info" },
+          { "value": 1, "label": "Customer: ACME" },
+          { "value": 2, "label": "Overdue", "tone": "danger" }
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "name": "@tswebui/renderer",
+  "version": "0.2.0",
+  "private": true,
+  "description": "DOM-free A2UI 1.0 rendering engine with a thin React adapter.",
+  "keywords": ["a2ui", "tswebui", "generative-ui", "agent-ui", "renderer", "react"],
+  "license": "Apache-2.0",
+  "author": "Jan B. Krejčí",
+  "homepage": "https://github.com/janbkrejci/TSWebUI-a2ui/tree/main/packages/renderer#readme",
+  "bugs": {
+    "url": "https://github.com/janbkrejci/TSWebUI-a2ui/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/janbkrejci/TSWebUI-a2ui.git",
+    "directory": "packages/renderer"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./react": "./src/react/index.ts",
+    "./react/testing": "./src/react/testing/index.ts",
+    "./core/*": "./src/core/*.ts"
+  },
+  "dependencies": {
+    "@tswebui/protocol": "workspace:*",
+    "date-fns": "4.4.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}

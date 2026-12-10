@@ -1,0 +1,14 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/protocol" },
+    { "path": "packages/protocol/tsconfig.test.json" },
+    { "path": "packages/schemas" },
+    { "path": "packages/renderer" },
+    { "path": "packages/renderer/tsconfig.test.json" },
+    { "path": "packages/catalog" },
+    { "path": "packages/react" },
+    { "path": "packages/agent" },
+    { "path": "packages/showcase" }
+  ]
+}

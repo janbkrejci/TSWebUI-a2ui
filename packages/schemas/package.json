@@ -1,0 +1,30 @@
+{
+  "name": "@tswebui/schemas",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Component schemas, the catalog build and message validation of the TSWebUI A2UI catalog, without React.",
+  "keywords": ["a2ui", "tswebui", "generative-ui", "agent-ui", "schema", "catalog", "typebox"],
+  "license": "Apache-2.0",
+  "author": "Jan B. Krejčí",
+  "homepage": "https://github.com/janbkrejci/TSWebUI-a2ui/tree/main/packages/schemas#readme",
+  "bugs": {
+    "url": "https://github.com/janbkrejci/TSWebUI-a2ui/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/janbkrejci/TSWebUI-a2ui.git",
+    "directory": "packages/schemas"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "type": "module",
+  "exports": {
+    "./*": "./src/*.ts"
+  },
+  "dependencies": {
+    "@tswebui/protocol": "workspace:*",
+    "typebox": "1.4.2"
+  }
+}

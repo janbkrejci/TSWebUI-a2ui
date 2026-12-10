@@ -1,0 +1,73 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "accordion",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "accordion",
+      "components": [
+        {
+          "id": "root",
+          "component": "Accordion",
+          "multiple": true,
+          "variant": "default",
+          "value": {
+            "@path": "/ui/open"
+          },
+          "items": [
+            {
+              "title": "Order",
+              "child": "order"
+            },
+            {
+              "title": "Payment",
+              "child": "payment"
+            },
+            {
+              "title": {
+                "@path": "/ui/title"
+              },
+              "child": "shipping"
+            }
+          ]
+        },
+        {
+          "id": "order",
+          "component": "Text",
+          "text": "Three items in the cart"
+        },
+        {
+          "id": "payment",
+          "component": "Text",
+          "text": "Paid by card"
+        },
+        {
+          "id": "shipping",
+          "component": "Text",
+          "text": "Delivery within two days"
+        }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "accordion",
+      "path": "/",
+      "value": {
+        "ui": {
+          "open": [
+            0,
+            2
+          ],
+          "title": "Shipping"
+        }
+      }
+    }
+  }
+]

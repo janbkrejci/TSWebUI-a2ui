@@ -1,0 +1,18 @@
+{
+  "extends": "../../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": "../dist/types-scripts",
+    "tsBuildInfoFile": "../dist/tsconfig.scripts.tsbuildinfo",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "types": ["node"]
+  },
+  "include": ["."],
+  "references": [
+    { "path": ".." },
+    { "path": "../../protocol" },
+    { "path": "../../schemas" },
+    { "path": "../../renderer" },
+    { "path": "../../agent" }
+  ]
+}

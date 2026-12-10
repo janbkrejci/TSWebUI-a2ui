@@ -1,0 +1,19 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "window",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "window",
+      "components": [
+        { "id": "root", "component": "Window", "child": "body" },
+        { "id": "body", "component": "Text", "text": "Window content" }
+      ]
+    }
+  }
+]

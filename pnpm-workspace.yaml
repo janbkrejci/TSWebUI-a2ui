@@ -1,0 +1,15 @@
+packages:
+  - packages/*
+
+allowBuilds:
+  esbuild: true
+
+minimumReleaseAgeExclude:
+  - lucide-react@1.59.0
+  - typebox@1.4.2
+
+permissions:
+  '@tanstack/react-table':
+    skills: false
+
+saveExact: true

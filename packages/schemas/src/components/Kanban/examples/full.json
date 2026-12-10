@@ -1,0 +1,92 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "kanban",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "kanban",
+      "components": [
+        {
+          "id": "root",
+          "component": "Kanban",
+          "columns": { "@path": "/board/columns" },
+          "cards": { "@path": "/board/cards" },
+          "moveAction": {
+            "event": { "name": "moveCard", "context": { "title": { "@path": "title" } } }
+          },
+          "openAction": { "event": { "name": "openCard" } },
+          "emptyText": "Nothing here yet",
+          "moreAction": {
+            "event": { "name": "moreCards", "context": { "after": { "@path": "after" } } }
+          },
+          "moreText": "Load more"
+        }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "kanban",
+      "path": "/",
+      "value": {
+        "board": {
+          "columns": [
+            {
+              "id": "todo",
+              "label": "To do",
+              "tone": "neutral",
+              "total": "1000+",
+              "more": true,
+              "after": "cursor-todo-1"
+            },
+            {
+              "id": "doing",
+              "label": "In progress",
+              "tone": "info",
+              "total": 1,
+              "more": false,
+              "after": null
+            },
+            {
+              "id": "done",
+              "label": "Done",
+              "tone": "success",
+              "total": 0,
+              "more": false,
+              "after": null
+            }
+          ],
+          "cards": {
+            "0-0": [
+              {
+                "id": "c1",
+                "column": "todo",
+                "title": "Write the spec",
+                "subtitle": "Catalog C37",
+                "badge": "P1",
+                "assignee": "Jana"
+              },
+              { "id": "c2", "column": "todo", "title": "Review the design", "assignee": "Petr" }
+            ],
+            "1-0": [
+              {
+                "id": "c3",
+                "column": "doing",
+                "title": "Port the model",
+                "subtitle": "kanbanModel.ts",
+                "badge": 3,
+                "assignee": "Jana"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+]

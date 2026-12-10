@@ -1,0 +1,32 @@
+{
+  "name": "@tswebui/agent",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Server-side kit for A2UI agents: sessions, message builders, blueprints and a Hono HTTP adapter.",
+  "keywords": ["a2ui", "tswebui", "generative-ui", "agent-ui", "agent", "server", "hono", "sse"],
+  "license": "Apache-2.0",
+  "author": "Jan B. Krejčí",
+  "homepage": "https://github.com/janbkrejci/TSWebUI-a2ui/tree/main/packages/agent#readme",
+  "bugs": {
+    "url": "https://github.com/janbkrejci/TSWebUI-a2ui/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/janbkrejci/TSWebUI-a2ui.git",
+    "directory": "packages/agent"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "type": "module",
+  "exports": {
+    "./*": "./src/*.ts"
+  },
+  "dependencies": {
+    "@tswebui/protocol": "workspace:*",
+    "@tswebui/schemas": "workspace:*",
+    "fast-xml-parser": "5.11.2",
+    "hono": "4.13.13"
+  }
+}

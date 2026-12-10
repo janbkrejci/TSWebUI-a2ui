@@ -1,0 +1,54 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "alert",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "alert",
+      "components": [
+        {
+          "id": "root",
+          "component": "Alert",
+          "title": "Payment overdue",
+          "text": { "@path": "/invoice/message" },
+          "child": "alertBody",
+          "variant": "warning",
+          "icon": "schedule",
+          "closable": true,
+          "visible": { "@path": "/invoice/showAlert" },
+          "dismissAction": {
+            "event": {
+              "name": "dismissAlert",
+              "context": { "invoice": { "@path": "/invoice/id" } }
+            }
+          }
+        },
+        {
+          "id": "alertBody",
+          "component": "Text",
+          "text": "Pay within **7 days** to avoid a fee.",
+          "variant": "caption"
+        }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "alert",
+      "path": "/",
+      "value": {
+        "invoice": {
+          "id": "INV-42",
+          "message": "Invoice INV-42 is 3 days overdue.",
+          "showAlert": true
+        }
+      }
+    }
+  }
+]

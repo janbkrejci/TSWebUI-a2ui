@@ -1,0 +1,17 @@
+{
+  "polozky": [
+    { "kod": 8715793, "nazev": "Slupečná č. ev. 1, Lipno nad Vltavou (okres Český Krumlov)" },
+    { "kod": 86354914, "nazev": "Slupečná č. ev. 100, Lipno nad Vltavou (okres Český Krumlov)" },
+    { "kod": 8715912, "nazev": "Slupečná č. ev. 13, Lipno nad Vltavou (okres Český Krumlov)" },
+    { "kod": 8715921, "nazev": "Slupečná č. ev. 14, Lipno nad Vltavou (okres Český Krumlov)" },
+    { "kod": 8715947, "nazev": "Slupečná č. ev. 16, Lipno nad Vltavou (okres Český Krumlov)" },
+    { "kod": 8715939, "nazev": "Slupečná č. ev. 15, Lipno nad Vltavou (okres Český Krumlov)" },
+    { "kod": 8715882, "nazev": "Slupečná č. ev. 10, Lipno nad Vltavou (okres Český Krumlov)" },
+    { "kod": 8715891, "nazev": "Slupečná č. ev. 11, Lipno nad Vltavou (okres Český Krumlov)" },
+    { "kod": 8715955, "nazev": "Slupečná č. ev. 17, Lipno nad Vltavou (okres Český Krumlov)" },
+    { "kod": 8715971, "nazev": "Slupečná č. ev. 19, Lipno nad Vltavou (okres Český Krumlov)" },
+    { "kod": 8715904, "nazev": "Slupečná č. ev. 12, Lipno nad Vltavou (okres Český Krumlov)" },
+    { "kod": 8715963, "nazev": "Slupečná č. ev. 18, Lipno nad Vltavou (okres Český Krumlov)" }
+  ],
+  "existujiDalsiPolozky": false
+}

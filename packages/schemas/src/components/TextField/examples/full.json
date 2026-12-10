@@ -1,0 +1,140 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "textField",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "textField",
+      "components": [
+        {
+          "id": "root",
+          "component": "Column",
+          "children": ["name", "email", "bio", "age", "password", "code", "number", "order"]
+        },
+        {
+          "id": "name",
+          "component": "TextField",
+          "label": "Name",
+          "value": { "@path": "/user/name" },
+          "variant": "shortText",
+          "required": true,
+          "placeholder": "Jane Doe",
+          "hint": "As printed on your ID card.",
+          "maxLength": 80,
+          "selectAllOnFocus": true,
+          "autofocus": false,
+          "@checks": [
+            {
+              "condition": {
+                "@call": "length",
+                "args": { "value": { "@path": "/user/name" }, "max": 80 }
+              },
+              "message": "The name is too long."
+            }
+          ],
+          "changeAction": { "event": { "name": "nameChanged", "context": { "field": "name" } } },
+          "enterBehavior": "next"
+        },
+        {
+          "id": "email",
+          "component": "TextField",
+          "label": "E-mail",
+          "value": { "@path": "/user/email" },
+          "inputType": "email",
+          "icon": "mail",
+          "shortcut": "mod+e",
+          "error": { "@path": "/errors/email" },
+          "enterAction": { "event": { "name": "lookupEmail" } },
+          "escapeAction": { "event": { "name": "closeEmail" } },
+          "@checks": [
+            {
+              "condition": {
+                "@call": "regex",
+                "args": {
+                  "value": { "@path": "/user/email" },
+                  "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$"
+                }
+              },
+              "message": "Enter an e-mail address such as jane@example.com."
+            },
+            { "condition": { "@call": "email", "args": { "value": { "@path": "/user/email" } } } }
+          ],
+          "placeholder": "jane@example.com"
+        },
+        {
+          "id": "bio",
+          "component": "TextField",
+          "label": "About you",
+          "value": { "@path": "/user/bio" },
+          "variant": "longText",
+          "rows": 5,
+          "selectAllOnFocus": false
+        },
+        {
+          "id": "age",
+          "component": "TextField",
+          "label": "Age",
+          "value": { "@path": "/user/age" },
+          "variant": "number",
+          "readOnly": true,
+          "excludeFromSubmit": true
+        },
+        {
+          "id": "password",
+          "component": "TextField",
+          "label": "Password",
+          "value": { "@path": "/user/password" },
+          "variant": "obscured"
+        },
+        {
+          "id": "code",
+          "component": "TextField",
+          "label": "Invitation code",
+          "value": "DEMO-2026",
+          "hideLabel": true,
+          "disabled": true
+        },
+        {
+          "id": "number",
+          "component": "TextField",
+          "label": "Number",
+          "value": { "@path": "/user/number" },
+          "plain": true,
+          "placeholder": "Assigned on save"
+        },
+        {
+          "id": "order",
+          "component": "TextField",
+          "label": "Order",
+          "value": { "@path": "/user/order" },
+          "plain": true,
+          "valueAction": { "event": { "name": "openOrder", "context": { "id": 12 } } }
+        }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "textField",
+      "path": "/",
+      "value": {
+        "user": {
+          "name": "Jana Nováková",
+          "email": "jana@example.com",
+          "bio": "I like hiking.\nAnd reading.",
+          "age": "34",
+          "password": "secret",
+          "number": "",
+          "order": "OBJ-2026-0012"
+        },
+        "errors": {}
+      }
+    }
+  }
+]

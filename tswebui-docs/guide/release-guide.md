@@ -1,0 +1,83 @@
+# How to release the packages
+
+The packages are developed in a private source repository, together with an application that uses them. The public repository [github.com/janbkrejci/TSWebUI-a2ui](https://github.com/janbkrejci/TSWebUI-a2ui) is an export of it: one commit per release. The packages are published to [npmjs.org](https://www.npmjs.com/org/tswebui) from the public repository, with provenance, and its GitHub Pages serve the catalog, the showcase and these guides.
+
+The export holds the packages, the showcase, the templates, these guides, the release scripts (`scripts/kit/`), the Agent Skill and the root files of the public repository (README, LICENSE, NOTICE, its `package.json` and workspace, the TypeScript, Vitest and Biome configuration and the GitHub workflows). One list in the source repository decides what is exported; nothing else leaves it.
+
+## Once: the public repository
+
+Create `janbkrejci/TSWebUI-a2ui` on GitHub, public and empty: no README, no licence, no `.gitignore`. The first release creates its branch `main`.
+
+## Once: the npm token
+
+1. On npmjs.org, create the organisation `tswebui` if it does not exist yet. The packages are published under its scope `@tswebui`.
+2. On npmjs.org, create a granular access token that may publish the packages of the `@tswebui` organisation.
+3. In the public repository, under Settings → Secrets and variables → Actions, save it as `NPM_TOKEN`.
+
+## Once: the deploy key
+
+The source repository's CI pushes each release with an SSH deploy key that may write to the public repository and to nothing else.
+
+1. Create the key without a passphrase:
+
+   ```sh
+   ssh-keygen -t ed25519 -N "" -C "tswebui release" -f tswebui-deploy
+   ```
+
+2. In the public repository, under Settings → Deploy keys, add the content of `tswebui-deploy.pub` and tick **Allow write access**.
+3. In the source repository's CI, save the content of the private key `tswebui-deploy` as the secret `PUBLIC_REPO_DEPLOY_KEY`.
+4. Optionally set the CI variable `PUBLIC_REPO_AUTHOR_EMAIL` to the address of the release commits. The default is the GitHub noreply address `janbkrejci@users.noreply.github.com`; never use a private address.
+5. Delete both local key files.
+
+## Once: GitHub Pages
+
+In the public repository, under Settings → Pages, choose Source: **GitHub Actions**. After the first push to `main` the workflow `pages.yml` serves:
+
+- the catalog at its `catalogId`, [https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json](https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json), with `rules.txt`, `llms.txt` and the examples beside it,
+- the showcase at [/TSWebUI-a2ui/showcase/](https://janbkrejci.github.io/TSWebUI-a2ui/showcase/),
+- these guides at [/TSWebUI-a2ui/docs/](https://janbkrejci.github.io/TSWebUI-a2ui/docs/).
+
+`corepack pnpm kit:site <dir>` builds the same site locally.
+
+## Each release
+
+1. Choose the version by the rules in the [changelog](../../packages/CHANGELOG.md).
+2. In the source repository, set it in `KIT_VERSION` (`scripts/kit/pack.ts`), in the `version` of the six `packages/*/package.json` and in the three `package.json` files under `templates/`.
+3. In `packages/CHANGELOG.md`, rename "Unreleased" to the version and add a new, empty "Unreleased" above it. The release refuses a version without its section in the changelog.
+4. Try the release. It publishes to a registry on your computer only:
+
+   ```sh
+   corepack pnpm kit:build && corepack pnpm kit:pack && corepack pnpm kit:rehearse
+   ```
+
+5. Merge the change, then tag the merged commit in the source repository:
+
+   ```sh
+   git tag kit-v0.2.0
+   git push origin kit-v0.2.0
+   ```
+
+6. The source repository's CI builds the packages and tries both templates as in step 4. Then it exports the public tree (`corepack pnpm kit:export <dir>` shows the same tree locally), commits it as "Release 0.2.0" on top of `main` of the public repository, tags the commit `v0.2.0` and pushes both with the deploy key. It refuses a version whose tag `v<version>` the public repository already has, and it never forces a push.
+7. In the public repository, the push starts three GitHub workflows:
+   - `ci.yml` installs, runs `corepack pnpm verify` (lint, types, every package test, the catalog check), builds and packs the packages, tries both templates and builds the showcase. It also runs on every push and pull request.
+   - `release.yml`, on the tag `v0.2.0`, runs the checks of `ci.yml` and then publishes the six packages to npmjs.org with provenance (`NPM_TOKEN`). It skips a package whose version is already published.
+   - `pages.yml`, on `main`, deploys the catalog, the showcase and the guides to GitHub Pages.
+
+## Try the export locally
+
+```sh
+corepack pnpm kit:export /tmp/tswebui-public
+cd /tmp/tswebui-public
+git init
+corepack pnpm install --frozen-lockfile
+corepack pnpm verify
+```
+
+The folder must be empty or missing. The source repository's slow test does the same and also builds, packs, tries both templates and builds the showcase and the site: `KIT_EXPORT_FULL=1 corepack pnpm vitest run scripts/kit/export.test.ts`.
+
+## When it fails
+
+- The source repository's workflow failed before the push: nothing reached the public repository. Fix the cause and run the workflow again.
+- The public `release.yml` or `pages.yml` failed after the push: run the failed workflow again. The publish step skips the packages that are already published and never overwrites a version.
+
+Never move a tag whose version is published, not even in part: the packages would come from different commits. Release a new version instead.

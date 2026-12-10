@@ -1,0 +1,19 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "app-shell",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "app-shell",
+      "components": [
+        { "id": "root", "component": "AppShell", "content": "main" },
+        { "id": "main", "component": "Text", "text": "Main content" }
+      ]
+    }
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "aside",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "aside",
+      "components": [
+        {
+          "id": "root",
+          "component": "AsideLayout",
+          "child": "main",
+          "aside": "panel",
+          "asideWidth": 320,
+          "breakpoint": 1024,
+          "collapsed": { "@path": "/ui/asideCollapsed" },
+          "collapsible": true,
+          "title": "Activity",
+          "@accessibility": { "label": "Order and its activity" }
+        },
+        {
+          "id": "main",
+          "component": "Card",
+          "title": "Order OBJ-2026-0012",
+          "child": "mainBody"
+        },
+        {
+          "id": "mainBody",
+          "component": "Column",
+          "children": ["customer", "total"]
+        },
+        {
+          "id": "customer",
+          "component": "TextField",
+          "label": "Customer",
+          "value": { "@path": "/order/customer" }
+        },
+        {
+          "id": "total",
+          "component": "TextField",
+          "label": "Total",
+          "value": { "@path": "/order/total" },
+          "plain": true
+        },
+        {
+          "id": "panel",
+          "component": "Accordion",
+          "multiple": true,
+          "value": { "@path": "/ui/asideOpen" },
+          "items": [
+            { "title": "Activity", "child": "activity" },
+            { "title": "History", "child": "history" }
+          ]
+        },
+        {
+          "id": "activity",
+          "component": "Text",
+          "text": "Jana Nováková commented: ship on Monday."
+        },
+        { "id": "history", "component": "Text", "text": "State changed from Draft to Sent." }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "aside",
+      "path": "/",
+      "value": {
+        "ui": { "asideCollapsed": false, "asideOpen": [0, 1] },
+        "order": { "customer": "ACME s.r.o.", "total": "12 400,00 Kč" }
+      }
+    }
+  }
+]

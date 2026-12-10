@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TSWebUI example</title>
+    <link rel="icon" href="data:," />
+    <!-- The example's own storage: it starts with the showcase's theme, language and skin; a toggle
+         inside the example never reaches the showcase. Must run before anything reads storage. -->
+    <script>
+;(function () {
+  var query = new URLSearchParams(location.search)
+  var skin = null
+  try { skin = localStorage.getItem("tswebui-a2ui:skin") } catch (_e) {}
+  var values = new Map([
+    ["tswebui-a2ui:theme", query.get("theme")],
+    ["tswebui-a2ui:locale", query.get("lang")],
+    ["tswebui-a2ui:skin", skin],
+  ])
+  Object.defineProperty(window, "localStorage", {
+    value: {
+      getItem: function (key) { return values.get(key) || null },
+      setItem: function (key, value) { values.set(key, String(value)) },
+      removeItem: function (key) { values.delete(key) },
+    },
+  })
+})()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/example.tsx"></script>
+  </body>
+</html>

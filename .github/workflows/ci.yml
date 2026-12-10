@@ -1,0 +1,38 @@
+# Every push and pull request: lint, types, every package test, the kit build, the tarballs, both
+# templates installed from a local registry and opened in a browser, and the showcase build.
+# release.yml calls this workflow before it publishes.
+name: ci
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - name: corepack
+        run: corepack enable
+      - name: install
+        run: corepack pnpm install --frozen-lockfile
+      - name: browser
+        run: corepack pnpm exec playwright install --with-deps chromium
+      - name: verify (lint, types, every package test, the catalog)
+        run: corepack pnpm verify
+      - name: build the packages
+        run: corepack pnpm kit:build
+      - name: pack the packages
+        run: corepack pnpm kit:pack
+      - name: test both templates
+        run: corepack pnpm kit:rehearse
+      - name: build the showcase
+        run: corepack pnpm --filter @tswebui/showcase run build

@@ -1,0 +1,22 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "dateTimeInput",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "dateTimeInput",
+      "components": [
+        {
+          "id": "root",
+          "component": "DateTimeInput",
+          "value": ""
+        }
+      ]
+    }
+  }
+]

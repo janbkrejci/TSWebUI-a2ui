@@ -1,0 +1,32 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "button",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "button",
+      "components": [
+        {
+          "id": "root",
+          "component": "Button",
+          "child": "label",
+          "action": {
+            "event": {
+              "name": "save"
+            }
+          }
+        },
+        {
+          "id": "label",
+          "component": "Text",
+          "text": "Save"
+        }
+      ]
+    }
+  }
+]

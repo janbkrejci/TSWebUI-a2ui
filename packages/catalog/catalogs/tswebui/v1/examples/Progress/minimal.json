@@ -1,0 +1,22 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "progress",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "progress",
+      "components": [
+        {
+          "id": "root",
+          "component": "Progress",
+          "value": 0.4
+        }
+      ]
+    }
+  }
+]

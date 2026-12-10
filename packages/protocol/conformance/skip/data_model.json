@@ -1,0 +1,3 @@
+{
+  "data_model.yaml#test_data_model_set_defensive_copy_isolates_caller_mutation": "krok mutate_input ověřuje obrannou kopii hodnoty předané do set; datový model rendereru hodnotu nekopíruje a runner tuto operaci nezná"
+}

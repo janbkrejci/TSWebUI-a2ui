@@ -1,0 +1,4454 @@
+{
+  "Accordion": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "items.*.child",
+      "kind": "childId"
+    },
+    {
+      "path": "items.*.title",
+      "kind": "dynamic"
+    },
+    {
+      "path": "multiple",
+      "kind": "literal"
+    },
+    {
+      "path": "value",
+      "kind": "dynamic"
+    },
+    {
+      "path": "variant",
+      "kind": "literal"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "AddressAutocomplete": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "autofocus",
+      "kind": "literal"
+    },
+    {
+      "path": "changeAction",
+      "kind": "action"
+    },
+    {
+      "path": "checks",
+      "kind": "checks"
+    },
+    {
+      "path": "debounceMs",
+      "kind": "literal"
+    },
+    {
+      "path": "disabled",
+      "kind": "dynamic"
+    },
+    {
+      "path": "enterAction",
+      "kind": "action"
+    },
+    {
+      "path": "enterBehavior",
+      "kind": "literal"
+    },
+    {
+      "path": "error",
+      "kind": "dynamic"
+    },
+    {
+      "path": "escapeAction",
+      "kind": "action"
+    },
+    {
+      "path": "excludeFromSubmit",
+      "kind": "literal"
+    },
+    {
+      "path": "hideLabel",
+      "kind": "literal"
+    },
+    {
+      "path": "hint",
+      "kind": "dynamic"
+    },
+    {
+      "path": "label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "minChars",
+      "kind": "literal"
+    },
+    {
+      "path": "placeholder",
+      "kind": "dynamic"
+    },
+    {
+      "path": "readOnly",
+      "kind": "dynamic"
+    },
+    {
+      "path": "required",
+      "kind": "literal"
+    },
+    {
+      "path": "ruianUrl",
+      "kind": "literal"
+    },
+    {
+      "path": "showDetail",
+      "kind": "literal"
+    },
+    {
+      "path": "value",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Alert": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "child",
+      "kind": "childId"
+    },
+    {
+      "path": "closable",
+      "kind": "literal"
+    },
+    {
+      "path": "dismissAction",
+      "kind": "action"
+    },
+    {
+      "path": "icon",
+      "kind": "literal"
+    },
+    {
+      "path": "text",
+      "kind": "dynamic"
+    },
+    {
+      "path": "title",
+      "kind": "dynamic"
+    },
+    {
+      "path": "variant",
+      "kind": "literal"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "AppShell": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "collapsedWidth",
+      "kind": "literal"
+    },
+    {
+      "path": "content",
+      "kind": "childId"
+    },
+    {
+      "path": "mobileBreakpoint",
+      "kind": "literal"
+    },
+    {
+      "path": "sidePanel",
+      "kind": "childId"
+    },
+    {
+      "path": "sidePanelOpen",
+      "kind": "dynamic"
+    },
+    {
+      "path": "sidePanelWidth",
+      "kind": "dynamic"
+    },
+    {
+      "path": "sidebar",
+      "kind": "childId"
+    },
+    {
+      "path": "sidebarCollapsed",
+      "kind": "dynamic"
+    },
+    {
+      "path": "sidebarOpen",
+      "kind": "dynamic"
+    },
+    {
+      "path": "sidebarWidth",
+      "kind": "literal"
+    },
+    {
+      "path": "topBar",
+      "kind": "childId"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    },
+    {
+      "path": "windows",
+      "kind": "childList"
+    }
+  ],
+  "AsideLayout": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "aside",
+      "kind": "childId"
+    },
+    {
+      "path": "asideWidth",
+      "kind": "literal"
+    },
+    {
+      "path": "breakpoint",
+      "kind": "literal"
+    },
+    {
+      "path": "child",
+      "kind": "childId"
+    },
+    {
+      "path": "collapsed",
+      "kind": "dynamic"
+    },
+    {
+      "path": "collapsible",
+      "kind": "literal"
+    },
+    {
+      "path": "title",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "AudioPlayer": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "url",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Avatar": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "name",
+      "kind": "dynamic"
+    },
+    {
+      "path": "size",
+      "kind": "literal"
+    },
+    {
+      "path": "src",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Badge": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "dot",
+      "kind": "literal"
+    },
+    {
+      "path": "icon",
+      "kind": "literal"
+    },
+    {
+      "path": "text",
+      "kind": "dynamic"
+    },
+    {
+      "path": "tone",
+      "kind": "literal"
+    },
+    {
+      "path": "variant",
+      "kind": "literal"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Button": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "action",
+      "kind": "action"
+    },
+    {
+      "path": "block",
+      "kind": "literal"
+    },
+    {
+      "path": "checks",
+      "kind": "checks"
+    },
+    {
+      "path": "child",
+      "kind": "childId"
+    },
+    {
+      "path": "confirmation.buttons.*.action",
+      "kind": "action"
+    },
+    {
+      "path": "confirmation.buttons.*.confirm",
+      "kind": "literal"
+    },
+    {
+      "path": "confirmation.buttons.*.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "confirmation.buttons.*.position",
+      "kind": "literal"
+    },
+    {
+      "path": "confirmation.buttons.*.variant",
+      "kind": "literal"
+    },
+    {
+      "path": "confirmation.text",
+      "kind": "dynamic"
+    },
+    {
+      "path": "confirmation.title",
+      "kind": "dynamic"
+    },
+    {
+      "path": "disabled",
+      "kind": "dynamic"
+    },
+    {
+      "path": "disabledReason",
+      "kind": "dynamic"
+    },
+    {
+      "path": "fieldAligned",
+      "kind": "literal"
+    },
+    {
+      "path": "formRole",
+      "kind": "literal"
+    },
+    {
+      "path": "loading",
+      "kind": "dynamic"
+    },
+    {
+      "path": "menu.*.action",
+      "kind": "action"
+    },
+    {
+      "path": "menu.*.confirmation.buttons.*.action",
+      "kind": "action"
+    },
+    {
+      "path": "menu.*.confirmation.buttons.*.confirm",
+      "kind": "literal"
+    },
+    {
+      "path": "menu.*.confirmation.buttons.*.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "menu.*.confirmation.buttons.*.position",
+      "kind": "literal"
+    },
+    {
+      "path": "menu.*.confirmation.buttons.*.variant",
+      "kind": "literal"
+    },
+    {
+      "path": "menu.*.confirmation.text",
+      "kind": "dynamic"
+    },
+    {
+      "path": "menu.*.confirmation.title",
+      "kind": "dynamic"
+    },
+    {
+      "path": "menu.*.disabled",
+      "kind": "dynamic"
+    },
+    {
+      "path": "menu.*.disabledReason",
+      "kind": "dynamic"
+    },
+    {
+      "path": "menu.*.icon",
+      "kind": "literal"
+    },
+    {
+      "path": "menu.*.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "menu.*.tone",
+      "kind": "literal"
+    },
+    {
+      "path": "menuLabel",
+      "kind": "dynamic"
+    },
+    {
+      "path": "shortcut",
+      "kind": "literal"
+    },
+    {
+      "path": "size",
+      "kind": "literal"
+    },
+    {
+      "path": "tooltip",
+      "kind": "dynamic"
+    },
+    {
+      "path": "variant",
+      "kind": "literal"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "ButtonGroup": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "autofocus",
+      "kind": "literal"
+    },
+    {
+      "path": "changeAction",
+      "kind": "action"
+    },
+    {
+      "path": "checks",
+      "kind": "checks"
+    },
+    {
+      "path": "disabled",
+      "kind": "dynamic"
+    },
+    {
+      "path": "enterAction",
+      "kind": "action"
+    },
+    {
+      "path": "enterBehavior",
+      "kind": "literal"
+    },
+    {
+      "path": "error",
+      "kind": "dynamic"
+    },
+    {
+      "path": "escapeAction",
+      "kind": "action"
+    },
+    {
+      "path": "excludeFromSubmit",
+      "kind": "literal"
+    },
+    {
+      "path": "hideLabel",
+      "kind": "literal"
+    },
+    {
+      "path": "hint",
+      "kind": "dynamic"
+    },
+    {
+      "path": "label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "options",
+      "kind": "dynamic"
+    },
+    {
+      "path": "options.*.disabled",
+      "kind": "literal"
+    },
+    {
+      "path": "options.*.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "options.*.tone",
+      "kind": "literal"
+    },
+    {
+      "path": "options.*.value",
+      "kind": "literal"
+    },
+    {
+      "path": "readOnly",
+      "kind": "dynamic"
+    },
+    {
+      "path": "required",
+      "kind": "literal"
+    },
+    {
+      "path": "value",
+      "kind": "dynamic"
+    },
+    {
+      "path": "variant",
+      "kind": "literal"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Calendar": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "createAction",
+      "kind": "action"
+    },
+    {
+      "path": "date",
+      "kind": "dynamic"
+    },
+    {
+      "path": "dayTotals",
+      "kind": "dynamic"
+    },
+    {
+      "path": "events",
+      "kind": "dynamic"
+    },
+    {
+      "path": "events.*.date",
+      "kind": "literal"
+    },
+    {
+      "path": "events.*.end",
+      "kind": "literal"
+    },
+    {
+      "path": "events.*.id",
+      "kind": "literal"
+    },
+    {
+      "path": "events.*.start",
+      "kind": "literal"
+    },
+    {
+      "path": "events.*.title",
+      "kind": "literal"
+    },
+    {
+      "path": "events.*.tone",
+      "kind": "literal"
+    },
+    {
+      "path": "maxVisible",
+      "kind": "literal"
+    },
+    {
+      "path": "month",
+      "kind": "dynamic"
+    },
+    {
+      "path": "moreAction",
+      "kind": "action"
+    },
+    {
+      "path": "navigateAction",
+      "kind": "action"
+    },
+    {
+      "path": "openAction",
+      "kind": "action"
+    },
+    {
+      "path": "view",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Card": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "child",
+      "kind": "childId"
+    },
+    {
+      "path": "description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "footer",
+      "kind": "childId"
+    },
+    {
+      "path": "padding",
+      "kind": "literal"
+    },
+    {
+      "path": "title",
+      "kind": "dynamic"
+    },
+    {
+      "path": "variant",
+      "kind": "literal"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Chart": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "currency",
+      "kind": "literal"
+    },
+    {
+      "path": "donutLabel",
+      "kind": "dynamic"
+    },
+    {
+      "path": "height",
+      "kind": "literal"
+    },
+    {
+      "path": "kind",
+      "kind": "literal"
+    },
+    {
+      "path": "labels",
+      "kind": "dynamic"
+    },
+    {
+      "path": "series",
+      "kind": "dynamic"
+    },
+    {
+      "path": "series.*.color",
+      "kind": "literal"
+    },
+    {
+      "path": "series.*.data",
+      "kind": "literal"
+    },
+    {
+      "path": "series.*.name",
+      "kind": "dynamic"
+    },
+    {
+      "path": "showGrid",
+      "kind": "literal"
+    },
+    {
+      "path": "showLegend",
+      "kind": "literal"
+    },
+    {
+      "path": "stacked",
+      "kind": "literal"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    },
+    {
+      "path": "yFormat",
+      "kind": "literal"
+    }
+  ],
+  "CheckBox": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "autofocus",
+      "kind": "literal"
+    },
+    {
+      "path": "changeAction",
+      "kind": "action"
+    },
+    {
+      "path": "checks",
+      "kind": "checks"
+    },
+    {
+      "path": "disabled",
+      "kind": "dynamic"
+    },
+    {
+      "path": "enterAction",
+      "kind": "action"
+    },
+    {
+      "path": "error",
+      "kind": "dynamic"
+    },
+    {
+      "path": "escapeAction",
+      "kind": "action"
+    },
+    {
+      "path": "excludeFromSubmit",
+      "kind": "literal"
+    },
+    {
+      "path": "hideLabel",
+      "kind": "literal"
+    },
+    {
+      "path": "hint",
+      "kind": "dynamic"
+    },
+    {
+      "path": "label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "readOnly",
+      "kind": "dynamic"
+    },
+    {
+      "path": "required",
+      "kind": "literal"
+    },
+    {
+      "path": "value",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "ChoicePicker": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "autofocus",
+      "kind": "literal"
+    },
+    {
+      "path": "changeAction",
+      "kind": "action"
+    },
+    {
+      "path": "checks",
+      "kind": "checks"
+    },
+    {
+      "path": "disabled",
+      "kind": "dynamic"
+    },
+    {
+      "path": "displayStyle",
+      "kind": "literal"
+    },
+    {
+      "path": "enterAction",
+      "kind": "action"
+    },
+    {
+      "path": "enterBehavior",
+      "kind": "literal"
+    },
+    {
+      "path": "error",
+      "kind": "dynamic"
+    },
+    {
+      "path": "escapeAction",
+      "kind": "action"
+    },
+    {
+      "path": "excludeFromSubmit",
+      "kind": "literal"
+    },
+    {
+      "path": "filterable",
+      "kind": "literal"
+    },
+    {
+      "path": "hideLabel",
+      "kind": "literal"
+    },
+    {
+      "path": "hint",
+      "kind": "dynamic"
+    },
+    {
+      "path": "label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "options.*.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "options.*.value",
+      "kind": "literal"
+    },
+    {
+      "path": "placeholder",
+      "kind": "dynamic"
+    },
+    {
+      "path": "readOnly",
+      "kind": "dynamic"
+    },
+    {
+      "path": "required",
+      "kind": "literal"
+    },
+    {
+      "path": "value",
+      "kind": "dynamic"
+    },
+    {
+      "path": "variant",
+      "kind": "literal"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Column": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "align",
+      "kind": "literal"
+    },
+    {
+      "path": "children",
+      "kind": "childList"
+    },
+    {
+      "path": "dnd.emptyText",
+      "kind": "dynamic"
+    },
+    {
+      "path": "dnd.group",
+      "kind": "literal"
+    },
+    {
+      "path": "dnd.moveAction",
+      "kind": "action"
+    },
+    {
+      "path": "gap",
+      "kind": "literal"
+    },
+    {
+      "path": "justify",
+      "kind": "literal"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    },
+    {
+      "path": "wrap",
+      "kind": "literal"
+    }
+  ],
+  "Combobox": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "allowCustom",
+      "kind": "literal"
+    },
+    {
+      "path": "autofocus",
+      "kind": "literal"
+    },
+    {
+      "path": "changeAction",
+      "kind": "action"
+    },
+    {
+      "path": "checks",
+      "kind": "checks"
+    },
+    {
+      "path": "clearable",
+      "kind": "literal"
+    },
+    {
+      "path": "disabled",
+      "kind": "dynamic"
+    },
+    {
+      "path": "enterAction",
+      "kind": "action"
+    },
+    {
+      "path": "enterBehavior",
+      "kind": "literal"
+    },
+    {
+      "path": "error",
+      "kind": "dynamic"
+    },
+    {
+      "path": "escapeAction",
+      "kind": "action"
+    },
+    {
+      "path": "excludeFromSubmit",
+      "kind": "literal"
+    },
+    {
+      "path": "hideLabel",
+      "kind": "literal"
+    },
+    {
+      "path": "hint",
+      "kind": "dynamic"
+    },
+    {
+      "path": "label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "loading",
+      "kind": "dynamic"
+    },
+    {
+      "path": "minQueryLength",
+      "kind": "literal"
+    },
+    {
+      "path": "notFoundMessage",
+      "kind": "dynamic"
+    },
+    {
+      "path": "openAction",
+      "kind": "action"
+    },
+    {
+      "path": "options",
+      "kind": "dynamic"
+    },
+    {
+      "path": "options.*.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "options.*.disabled",
+      "kind": "literal"
+    },
+    {
+      "path": "options.*.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "options.*.value",
+      "kind": "literal"
+    },
+    {
+      "path": "placeholder",
+      "kind": "dynamic"
+    },
+    {
+      "path": "readOnly",
+      "kind": "dynamic"
+    },
+    {
+      "path": "required",
+      "kind": "literal"
+    },
+    {
+      "path": "searchAction",
+      "kind": "action"
+    },
+    {
+      "path": "value",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "DateTimeInput": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "autofocus",
+      "kind": "literal"
+    },
+    {
+      "path": "changeAction",
+      "kind": "action"
+    },
+    {
+      "path": "checks",
+      "kind": "checks"
+    },
+    {
+      "path": "clearButtonText",
+      "kind": "dynamic"
+    },
+    {
+      "path": "disableFuture",
+      "kind": "literal"
+    },
+    {
+      "path": "disabled",
+      "kind": "dynamic"
+    },
+    {
+      "path": "displayFormat",
+      "kind": "literal"
+    },
+    {
+      "path": "enableDate",
+      "kind": "literal"
+    },
+    {
+      "path": "enableTime",
+      "kind": "literal"
+    },
+    {
+      "path": "enterAction",
+      "kind": "action"
+    },
+    {
+      "path": "enterBehavior",
+      "kind": "literal"
+    },
+    {
+      "path": "error",
+      "kind": "dynamic"
+    },
+    {
+      "path": "escapeAction",
+      "kind": "action"
+    },
+    {
+      "path": "excludeFromSubmit",
+      "kind": "literal"
+    },
+    {
+      "path": "hideLabel",
+      "kind": "literal"
+    },
+    {
+      "path": "hint",
+      "kind": "dynamic"
+    },
+    {
+      "path": "label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "max",
+      "kind": "dynamic"
+    },
+    {
+      "path": "min",
+      "kind": "dynamic"
+    },
+    {
+      "path": "placeholder",
+      "kind": "dynamic"
+    },
+    {
+      "path": "readOnly",
+      "kind": "dynamic"
+    },
+    {
+      "path": "required",
+      "kind": "literal"
+    },
+    {
+      "path": "selectAllOnFocus",
+      "kind": "literal"
+    },
+    {
+      "path": "showClearButton",
+      "kind": "literal"
+    },
+    {
+      "path": "showTodayButton",
+      "kind": "literal"
+    },
+    {
+      "path": "todayButtonText",
+      "kind": "dynamic"
+    },
+    {
+      "path": "value",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Divider": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "axis",
+      "kind": "literal"
+    },
+    {
+      "path": "label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "labelAlign",
+      "kind": "literal"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "FileUpload": [
+    {
+      "path": "accept",
+      "kind": "literal"
+    },
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "addFileLabel",
+      "kind": "dynamic"
+    },
+    {
+      "path": "autofocus",
+      "kind": "literal"
+    },
+    {
+      "path": "changeAction",
+      "kind": "action"
+    },
+    {
+      "path": "checks",
+      "kind": "checks"
+    },
+    {
+      "path": "disabled",
+      "kind": "dynamic"
+    },
+    {
+      "path": "dropLabel",
+      "kind": "dynamic"
+    },
+    {
+      "path": "enterAction",
+      "kind": "action"
+    },
+    {
+      "path": "enterBehavior",
+      "kind": "literal"
+    },
+    {
+      "path": "error",
+      "kind": "dynamic"
+    },
+    {
+      "path": "escapeAction",
+      "kind": "action"
+    },
+    {
+      "path": "excludeFromSubmit",
+      "kind": "literal"
+    },
+    {
+      "path": "hideLabel",
+      "kind": "literal"
+    },
+    {
+      "path": "hint",
+      "kind": "dynamic"
+    },
+    {
+      "path": "label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "maxFiles",
+      "kind": "literal"
+    },
+    {
+      "path": "maxSize",
+      "kind": "literal"
+    },
+    {
+      "path": "multiple",
+      "kind": "literal"
+    },
+    {
+      "path": "placeholder",
+      "kind": "dynamic"
+    },
+    {
+      "path": "readOnly",
+      "kind": "dynamic"
+    },
+    {
+      "path": "required",
+      "kind": "literal"
+    },
+    {
+      "path": "showDropZone",
+      "kind": "literal"
+    },
+    {
+      "path": "uploadUrl",
+      "kind": "literal"
+    },
+    {
+      "path": "value",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "FilterChips": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "clearAction",
+      "kind": "action"
+    },
+    {
+      "path": "clearLabel",
+      "kind": "dynamic"
+    },
+    {
+      "path": "items",
+      "kind": "dynamic"
+    },
+    {
+      "path": "removeAction",
+      "kind": "action"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Form": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "activeTab",
+      "kind": "dynamic"
+    },
+    {
+      "path": "changeAction",
+      "kind": "action"
+    },
+    {
+      "path": "dataPath",
+      "kind": "literal"
+    },
+    {
+      "path": "dirty",
+      "kind": "dynamic"
+    },
+    {
+      "path": "dirtyAction",
+      "kind": "action"
+    },
+    {
+      "path": "disabled",
+      "kind": "dynamic"
+    },
+    {
+      "path": "errors",
+      "kind": "dynamic"
+    },
+    {
+      "path": "fill",
+      "kind": "literal"
+    },
+    {
+      "path": "footer.*.child",
+      "kind": "childId"
+    },
+    {
+      "path": "footer.*.position",
+      "kind": "literal"
+    },
+    {
+      "path": "footerDivider",
+      "kind": "literal"
+    },
+    {
+      "path": "highlightDirtyFooter",
+      "kind": "literal"
+    },
+    {
+      "path": "leaveGuard",
+      "kind": "literal"
+    },
+    {
+      "path": "maxWidth",
+      "kind": "literal"
+    },
+    {
+      "path": "readOnly",
+      "kind": "dynamic"
+    },
+    {
+      "path": "rows.*.items.*.align",
+      "kind": "literal"
+    },
+    {
+      "path": "rows.*.items.*.child",
+      "kind": "childId"
+    },
+    {
+      "path": "rows.*.items.*.width",
+      "kind": "literal"
+    },
+    {
+      "path": "stickyFooter",
+      "kind": "literal"
+    },
+    {
+      "path": "submitOnEnter",
+      "kind": "literal"
+    },
+    {
+      "path": "tabChangeAction",
+      "kind": "action"
+    },
+    {
+      "path": "tabs.*.rows.*.items.*.align",
+      "kind": "literal"
+    },
+    {
+      "path": "tabs.*.rows.*.items.*.child",
+      "kind": "childId"
+    },
+    {
+      "path": "tabs.*.rows.*.items.*.width",
+      "kind": "literal"
+    },
+    {
+      "path": "tabs.*.title",
+      "kind": "dynamic"
+    },
+    {
+      "path": "tabs.*.visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "touched",
+      "kind": "dynamic"
+    },
+    {
+      "path": "validationMode",
+      "kind": "literal"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Icon": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "name",
+      "kind": "dynamic"
+    },
+    {
+      "path": "name.svgPath",
+      "kind": "dynamic"
+    },
+    {
+      "path": "size",
+      "kind": "literal"
+    },
+    {
+      "path": "tone",
+      "kind": "literal"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Image": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "fit",
+      "kind": "literal"
+    },
+    {
+      "path": "url",
+      "kind": "dynamic"
+    },
+    {
+      "path": "variant",
+      "kind": "literal"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "ImageUpload": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "addFileLabel",
+      "kind": "dynamic"
+    },
+    {
+      "path": "autofocus",
+      "kind": "literal"
+    },
+    {
+      "path": "changeAction",
+      "kind": "action"
+    },
+    {
+      "path": "checks",
+      "kind": "checks"
+    },
+    {
+      "path": "disabled",
+      "kind": "dynamic"
+    },
+    {
+      "path": "dropLabel",
+      "kind": "dynamic"
+    },
+    {
+      "path": "enterAction",
+      "kind": "action"
+    },
+    {
+      "path": "enterBehavior",
+      "kind": "literal"
+    },
+    {
+      "path": "error",
+      "kind": "dynamic"
+    },
+    {
+      "path": "escapeAction",
+      "kind": "action"
+    },
+    {
+      "path": "excludeFromSubmit",
+      "kind": "literal"
+    },
+    {
+      "path": "hideLabel",
+      "kind": "literal"
+    },
+    {
+      "path": "hint",
+      "kind": "dynamic"
+    },
+    {
+      "path": "label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "maxFiles",
+      "kind": "literal"
+    },
+    {
+      "path": "maxSize",
+      "kind": "literal"
+    },
+    {
+      "path": "multiple",
+      "kind": "literal"
+    },
+    {
+      "path": "placeholder",
+      "kind": "dynamic"
+    },
+    {
+      "path": "readOnly",
+      "kind": "dynamic"
+    },
+    {
+      "path": "required",
+      "kind": "literal"
+    },
+    {
+      "path": "showDropZone",
+      "kind": "literal"
+    },
+    {
+      "path": "thumbnailSize",
+      "kind": "literal"
+    },
+    {
+      "path": "uploadUrl",
+      "kind": "literal"
+    },
+    {
+      "path": "value",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Kanban": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "cards",
+      "kind": "dynamic"
+    },
+    {
+      "path": "cards.*.badge",
+      "kind": "literal"
+    },
+    {
+      "path": "cards.*.column",
+      "kind": "literal"
+    },
+    {
+      "path": "cards.*.id",
+      "kind": "literal"
+    },
+    {
+      "path": "cards.*.subtitle",
+      "kind": "literal"
+    },
+    {
+      "path": "cards.*.title",
+      "kind": "literal"
+    },
+    {
+      "path": "columns",
+      "kind": "dynamic"
+    },
+    {
+      "path": "columns.*.id",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "columns.*.more",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.tone",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.total",
+      "kind": "literal"
+    },
+    {
+      "path": "emptyText",
+      "kind": "dynamic"
+    },
+    {
+      "path": "moreAction",
+      "kind": "action"
+    },
+    {
+      "path": "moreText",
+      "kind": "dynamic"
+    },
+    {
+      "path": "moveAction",
+      "kind": "action"
+    },
+    {
+      "path": "openAction",
+      "kind": "action"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "LineItems": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "addLabel",
+      "kind": "dynamic"
+    },
+    {
+      "path": "changeAction",
+      "kind": "action"
+    },
+    {
+      "path": "checks",
+      "kind": "checks"
+    },
+    {
+      "path": "columns.*.align",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.currency",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.format",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.key",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.max",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.min",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.minQueryLength",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.options",
+      "kind": "dynamic"
+    },
+    {
+      "path": "columns.*.options.*.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "columns.*.options.*.disabled",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.options.*.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "columns.*.options.*.value",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.required",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.scale",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.searchAction",
+      "kind": "action"
+    },
+    {
+      "path": "columns.*.title",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.type",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.valueKind",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.width",
+      "kind": "literal"
+    },
+    {
+      "path": "disabled",
+      "kind": "dynamic"
+    },
+    {
+      "path": "error",
+      "kind": "dynamic"
+    },
+    {
+      "path": "excludeFromSubmit",
+      "kind": "literal"
+    },
+    {
+      "path": "hideLabel",
+      "kind": "literal"
+    },
+    {
+      "path": "hint",
+      "kind": "dynamic"
+    },
+    {
+      "path": "label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "maxRows",
+      "kind": "literal"
+    },
+    {
+      "path": "minRows",
+      "kind": "literal"
+    },
+    {
+      "path": "newRow",
+      "kind": "literal"
+    },
+    {
+      "path": "readOnly",
+      "kind": "dynamic"
+    },
+    {
+      "path": "reorderable",
+      "kind": "literal"
+    },
+    {
+      "path": "required",
+      "kind": "literal"
+    },
+    {
+      "path": "value",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "List": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "align",
+      "kind": "literal"
+    },
+    {
+      "path": "children",
+      "kind": "childList"
+    },
+    {
+      "path": "direction",
+      "kind": "literal"
+    },
+    {
+      "path": "divided",
+      "kind": "literal"
+    },
+    {
+      "path": "emptyText",
+      "kind": "dynamic"
+    },
+    {
+      "path": "gap",
+      "kind": "literal"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Markdown": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "content",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Modal": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "closeAction",
+      "kind": "action"
+    },
+    {
+      "path": "content",
+      "kind": "childId"
+    },
+    {
+      "path": "description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "dismissible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "open",
+      "kind": "dynamic"
+    },
+    {
+      "path": "size",
+      "kind": "literal"
+    },
+    {
+      "path": "title",
+      "kind": "dynamic"
+    },
+    {
+      "path": "trigger",
+      "kind": "childId"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "MoneyField": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "autofocus",
+      "kind": "literal"
+    },
+    {
+      "path": "changeAction",
+      "kind": "action"
+    },
+    {
+      "path": "checks",
+      "kind": "checks"
+    },
+    {
+      "path": "currencies",
+      "kind": "literal"
+    },
+    {
+      "path": "defaultCurrency",
+      "kind": "literal"
+    },
+    {
+      "path": "disabled",
+      "kind": "dynamic"
+    },
+    {
+      "path": "enterAction",
+      "kind": "action"
+    },
+    {
+      "path": "enterBehavior",
+      "kind": "literal"
+    },
+    {
+      "path": "error",
+      "kind": "dynamic"
+    },
+    {
+      "path": "escapeAction",
+      "kind": "action"
+    },
+    {
+      "path": "excludeFromSubmit",
+      "kind": "literal"
+    },
+    {
+      "path": "hideLabel",
+      "kind": "literal"
+    },
+    {
+      "path": "hint",
+      "kind": "dynamic"
+    },
+    {
+      "path": "label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "max",
+      "kind": "literal"
+    },
+    {
+      "path": "min",
+      "kind": "literal"
+    },
+    {
+      "path": "placeholder",
+      "kind": "dynamic"
+    },
+    {
+      "path": "readOnly",
+      "kind": "dynamic"
+    },
+    {
+      "path": "required",
+      "kind": "literal"
+    },
+    {
+      "path": "scale",
+      "kind": "literal"
+    },
+    {
+      "path": "selectAllOnFocus",
+      "kind": "literal"
+    },
+    {
+      "path": "value",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "MultiSelect": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "allowCustom",
+      "kind": "literal"
+    },
+    {
+      "path": "autofocus",
+      "kind": "literal"
+    },
+    {
+      "path": "changeAction",
+      "kind": "action"
+    },
+    {
+      "path": "checks",
+      "kind": "checks"
+    },
+    {
+      "path": "disabled",
+      "kind": "dynamic"
+    },
+    {
+      "path": "enterAction",
+      "kind": "action"
+    },
+    {
+      "path": "enterBehavior",
+      "kind": "literal"
+    },
+    {
+      "path": "error",
+      "kind": "dynamic"
+    },
+    {
+      "path": "escapeAction",
+      "kind": "action"
+    },
+    {
+      "path": "excludeFromSubmit",
+      "kind": "literal"
+    },
+    {
+      "path": "hideLabel",
+      "kind": "literal"
+    },
+    {
+      "path": "hint",
+      "kind": "dynamic"
+    },
+    {
+      "path": "label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "notFoundMessage",
+      "kind": "dynamic"
+    },
+    {
+      "path": "options",
+      "kind": "dynamic"
+    },
+    {
+      "path": "options.*.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "options.*.disabled",
+      "kind": "literal"
+    },
+    {
+      "path": "options.*.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "options.*.value",
+      "kind": "literal"
+    },
+    {
+      "path": "placeholder",
+      "kind": "dynamic"
+    },
+    {
+      "path": "readOnly",
+      "kind": "dynamic"
+    },
+    {
+      "path": "required",
+      "kind": "literal"
+    },
+    {
+      "path": "value",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "NumberField": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "autofocus",
+      "kind": "literal"
+    },
+    {
+      "path": "changeAction",
+      "kind": "action"
+    },
+    {
+      "path": "checks",
+      "kind": "checks"
+    },
+    {
+      "path": "currency",
+      "kind": "literal"
+    },
+    {
+      "path": "decimals",
+      "kind": "literal"
+    },
+    {
+      "path": "disabled",
+      "kind": "dynamic"
+    },
+    {
+      "path": "enterAction",
+      "kind": "action"
+    },
+    {
+      "path": "enterBehavior",
+      "kind": "literal"
+    },
+    {
+      "path": "error",
+      "kind": "dynamic"
+    },
+    {
+      "path": "escapeAction",
+      "kind": "action"
+    },
+    {
+      "path": "excludeFromSubmit",
+      "kind": "literal"
+    },
+    {
+      "path": "grouping",
+      "kind": "literal"
+    },
+    {
+      "path": "hideLabel",
+      "kind": "literal"
+    },
+    {
+      "path": "hint",
+      "kind": "dynamic"
+    },
+    {
+      "path": "label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "max",
+      "kind": "literal"
+    },
+    {
+      "path": "min",
+      "kind": "literal"
+    },
+    {
+      "path": "placeholder",
+      "kind": "dynamic"
+    },
+    {
+      "path": "readOnly",
+      "kind": "dynamic"
+    },
+    {
+      "path": "required",
+      "kind": "literal"
+    },
+    {
+      "path": "scale",
+      "kind": "literal"
+    },
+    {
+      "path": "selectAllOnFocus",
+      "kind": "literal"
+    },
+    {
+      "path": "unit",
+      "kind": "dynamic"
+    },
+    {
+      "path": "value",
+      "kind": "dynamic"
+    },
+    {
+      "path": "valueKind",
+      "kind": "literal"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Popover": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "align",
+      "kind": "literal"
+    },
+    {
+      "path": "closeAction",
+      "kind": "action"
+    },
+    {
+      "path": "content",
+      "kind": "childId"
+    },
+    {
+      "path": "count",
+      "kind": "dynamic"
+    },
+    {
+      "path": "icon",
+      "kind": "literal"
+    },
+    {
+      "path": "label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "open",
+      "kind": "dynamic"
+    },
+    {
+      "path": "variant",
+      "kind": "literal"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    },
+    {
+      "path": "width",
+      "kind": "literal"
+    }
+  ],
+  "Preview": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "caption",
+      "kind": "dynamic"
+    },
+    {
+      "path": "emptyText",
+      "kind": "dynamic"
+    },
+    {
+      "path": "height",
+      "kind": "literal"
+    },
+    {
+      "path": "kind",
+      "kind": "literal"
+    },
+    {
+      "path": "src",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Progress": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "indeterminate",
+      "kind": "dynamic"
+    },
+    {
+      "path": "label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "showValue",
+      "kind": "literal"
+    },
+    {
+      "path": "tone",
+      "kind": "literal"
+    },
+    {
+      "path": "value",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "RadioGroup": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "autofocus",
+      "kind": "literal"
+    },
+    {
+      "path": "changeAction",
+      "kind": "action"
+    },
+    {
+      "path": "checks",
+      "kind": "checks"
+    },
+    {
+      "path": "disabled",
+      "kind": "dynamic"
+    },
+    {
+      "path": "enterAction",
+      "kind": "action"
+    },
+    {
+      "path": "enterBehavior",
+      "kind": "literal"
+    },
+    {
+      "path": "error",
+      "kind": "dynamic"
+    },
+    {
+      "path": "escapeAction",
+      "kind": "action"
+    },
+    {
+      "path": "excludeFromSubmit",
+      "kind": "literal"
+    },
+    {
+      "path": "hideLabel",
+      "kind": "literal"
+    },
+    {
+      "path": "hint",
+      "kind": "dynamic"
+    },
+    {
+      "path": "label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "options",
+      "kind": "dynamic"
+    },
+    {
+      "path": "options.*.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "options.*.disabled",
+      "kind": "literal"
+    },
+    {
+      "path": "options.*.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "options.*.value",
+      "kind": "literal"
+    },
+    {
+      "path": "orientation",
+      "kind": "literal"
+    },
+    {
+      "path": "readOnly",
+      "kind": "dynamic"
+    },
+    {
+      "path": "required",
+      "kind": "literal"
+    },
+    {
+      "path": "value",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "RelationshipPicker": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "autofocus",
+      "kind": "literal"
+    },
+    {
+      "path": "changeAction",
+      "kind": "action"
+    },
+    {
+      "path": "checks",
+      "kind": "checks"
+    },
+    {
+      "path": "chipDisplayFields",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.align",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.canBeCopied",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.cell",
+      "kind": "childId"
+    },
+    {
+      "path": "columns.*.clickable",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.copyOnly",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.currency",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.decimalPlaces",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.defaultTone",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.filterOptions",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.filterWidget",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.filterable",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.grow",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.key",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.showSeconds",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.sortable",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.title",
+      "kind": "dynamic"
+    },
+    {
+      "path": "columns.*.toneMap",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.type",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.unshowable",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.visible",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.width",
+      "kind": "literal"
+    },
+    {
+      "path": "createAction",
+      "kind": "action"
+    },
+    {
+      "path": "dialogWidth",
+      "kind": "literal"
+    },
+    {
+      "path": "disabled",
+      "kind": "dynamic"
+    },
+    {
+      "path": "displayFields",
+      "kind": "literal"
+    },
+    {
+      "path": "enterAction",
+      "kind": "action"
+    },
+    {
+      "path": "enterBehavior",
+      "kind": "literal"
+    },
+    {
+      "path": "error",
+      "kind": "dynamic"
+    },
+    {
+      "path": "escapeAction",
+      "kind": "action"
+    },
+    {
+      "path": "excludeFromSubmit",
+      "kind": "literal"
+    },
+    {
+      "path": "hideLabel",
+      "kind": "literal"
+    },
+    {
+      "path": "hint",
+      "kind": "dynamic"
+    },
+    {
+      "path": "label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "loading",
+      "kind": "dynamic"
+    },
+    {
+      "path": "maxChips",
+      "kind": "literal"
+    },
+    {
+      "path": "mode",
+      "kind": "literal"
+    },
+    {
+      "path": "options",
+      "kind": "dynamic"
+    },
+    {
+      "path": "placeholder",
+      "kind": "dynamic"
+    },
+    {
+      "path": "readOnly",
+      "kind": "dynamic"
+    },
+    {
+      "path": "required",
+      "kind": "literal"
+    },
+    {
+      "path": "rowMenu.*.confirmation.buttons.*.action",
+      "kind": "action"
+    },
+    {
+      "path": "rowMenu.*.confirmation.buttons.*.confirm",
+      "kind": "literal"
+    },
+    {
+      "path": "rowMenu.*.confirmation.buttons.*.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "rowMenu.*.confirmation.buttons.*.position",
+      "kind": "literal"
+    },
+    {
+      "path": "rowMenu.*.confirmation.buttons.*.variant",
+      "kind": "literal"
+    },
+    {
+      "path": "rowMenu.*.confirmation.text",
+      "kind": "dynamic"
+    },
+    {
+      "path": "rowMenu.*.confirmation.title",
+      "kind": "dynamic"
+    },
+    {
+      "path": "rowMenu.*.icon",
+      "kind": "literal"
+    },
+    {
+      "path": "rowMenu.*.id",
+      "kind": "literal"
+    },
+    {
+      "path": "rowMenu.*.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "rowMenu.*.tone",
+      "kind": "literal"
+    },
+    {
+      "path": "rowMenuAction",
+      "kind": "action"
+    },
+    {
+      "path": "searchAction",
+      "kind": "action"
+    },
+    {
+      "path": "table.filterable",
+      "kind": "literal"
+    },
+    {
+      "path": "table.pageSize",
+      "kind": "literal"
+    },
+    {
+      "path": "table.pageSizeOptions",
+      "kind": "literal"
+    },
+    {
+      "path": "table.paginated",
+      "kind": "literal"
+    },
+    {
+      "path": "table.reorderable",
+      "kind": "literal"
+    },
+    {
+      "path": "table.resizable",
+      "kind": "literal"
+    },
+    {
+      "path": "table.showColumnSelector",
+      "kind": "literal"
+    },
+    {
+      "path": "table.showSearch",
+      "kind": "literal"
+    },
+    {
+      "path": "table.sortable",
+      "kind": "literal"
+    },
+    {
+      "path": "table.unhideableColumns",
+      "kind": "literal"
+    },
+    {
+      "path": "targetEntity",
+      "kind": "dynamic"
+    },
+    {
+      "path": "value",
+      "kind": "dynamic"
+    },
+    {
+      "path": "valueField",
+      "kind": "literal"
+    },
+    {
+      "path": "variant",
+      "kind": "literal"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Row": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "align",
+      "kind": "literal"
+    },
+    {
+      "path": "children",
+      "kind": "childList"
+    },
+    {
+      "path": "gap",
+      "kind": "literal"
+    },
+    {
+      "path": "justify",
+      "kind": "literal"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    },
+    {
+      "path": "wrap",
+      "kind": "literal"
+    }
+  ],
+  "Select": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "autofocus",
+      "kind": "literal"
+    },
+    {
+      "path": "changeAction",
+      "kind": "action"
+    },
+    {
+      "path": "checks",
+      "kind": "checks"
+    },
+    {
+      "path": "clearable",
+      "kind": "literal"
+    },
+    {
+      "path": "disabled",
+      "kind": "dynamic"
+    },
+    {
+      "path": "enterAction",
+      "kind": "action"
+    },
+    {
+      "path": "enterBehavior",
+      "kind": "literal"
+    },
+    {
+      "path": "error",
+      "kind": "dynamic"
+    },
+    {
+      "path": "escapeAction",
+      "kind": "action"
+    },
+    {
+      "path": "excludeFromSubmit",
+      "kind": "literal"
+    },
+    {
+      "path": "hideLabel",
+      "kind": "literal"
+    },
+    {
+      "path": "hint",
+      "kind": "dynamic"
+    },
+    {
+      "path": "label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "options",
+      "kind": "dynamic"
+    },
+    {
+      "path": "options.*.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "options.*.disabled",
+      "kind": "literal"
+    },
+    {
+      "path": "options.*.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "options.*.value",
+      "kind": "literal"
+    },
+    {
+      "path": "placeholder",
+      "kind": "dynamic"
+    },
+    {
+      "path": "readOnly",
+      "kind": "dynamic"
+    },
+    {
+      "path": "required",
+      "kind": "literal"
+    },
+    {
+      "path": "value",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Sidebar": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "activeItem",
+      "kind": "dynamic"
+    },
+    {
+      "path": "collapsibleSections",
+      "kind": "literal"
+    },
+    {
+      "path": "footer",
+      "kind": "childId"
+    },
+    {
+      "path": "items",
+      "kind": "dynamic"
+    },
+    {
+      "path": "items.*.action",
+      "kind": "action"
+    },
+    {
+      "path": "items.*.badge",
+      "kind": "dynamic"
+    },
+    {
+      "path": "items.*.disabled",
+      "kind": "literal"
+    },
+    {
+      "path": "items.*.icon",
+      "kind": "literal"
+    },
+    {
+      "path": "items.*.id",
+      "kind": "literal"
+    },
+    {
+      "path": "items.*.items.*.action",
+      "kind": "action"
+    },
+    {
+      "path": "items.*.items.*.badge",
+      "kind": "dynamic"
+    },
+    {
+      "path": "items.*.items.*.disabled",
+      "kind": "literal"
+    },
+    {
+      "path": "items.*.items.*.icon",
+      "kind": "literal"
+    },
+    {
+      "path": "items.*.items.*.id",
+      "kind": "literal"
+    },
+    {
+      "path": "items.*.items.*.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "items.*.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "items.*.title",
+      "kind": "dynamic"
+    },
+    {
+      "path": "logo.icon",
+      "kind": "literal"
+    },
+    {
+      "path": "logo.imageUrl",
+      "kind": "dynamic"
+    },
+    {
+      "path": "logo.text",
+      "kind": "dynamic"
+    },
+    {
+      "path": "navigateAction",
+      "kind": "action"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Slider": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "autofocus",
+      "kind": "literal"
+    },
+    {
+      "path": "changeAction",
+      "kind": "action"
+    },
+    {
+      "path": "checks",
+      "kind": "checks"
+    },
+    {
+      "path": "disabled",
+      "kind": "dynamic"
+    },
+    {
+      "path": "enterAction",
+      "kind": "action"
+    },
+    {
+      "path": "enterBehavior",
+      "kind": "literal"
+    },
+    {
+      "path": "error",
+      "kind": "dynamic"
+    },
+    {
+      "path": "escapeAction",
+      "kind": "action"
+    },
+    {
+      "path": "excludeFromSubmit",
+      "kind": "literal"
+    },
+    {
+      "path": "hideLabel",
+      "kind": "literal"
+    },
+    {
+      "path": "hint",
+      "kind": "dynamic"
+    },
+    {
+      "path": "label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "max",
+      "kind": "literal"
+    },
+    {
+      "path": "min",
+      "kind": "literal"
+    },
+    {
+      "path": "placeholder",
+      "kind": "dynamic"
+    },
+    {
+      "path": "readOnly",
+      "kind": "dynamic"
+    },
+    {
+      "path": "required",
+      "kind": "literal"
+    },
+    {
+      "path": "showValue",
+      "kind": "literal"
+    },
+    {
+      "path": "step",
+      "kind": "literal"
+    },
+    {
+      "path": "steps",
+      "kind": "literal"
+    },
+    {
+      "path": "unit",
+      "kind": "dynamic"
+    },
+    {
+      "path": "value",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Stat": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "currency",
+      "kind": "literal"
+    },
+    {
+      "path": "delta",
+      "kind": "dynamic"
+    },
+    {
+      "path": "format",
+      "kind": "literal"
+    },
+    {
+      "path": "hint",
+      "kind": "dynamic"
+    },
+    {
+      "path": "label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "spark",
+      "kind": "dynamic"
+    },
+    {
+      "path": "value",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Stepper": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "active",
+      "kind": "dynamic"
+    },
+    {
+      "path": "steps.*.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "steps.*.title",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Switch": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "autofocus",
+      "kind": "literal"
+    },
+    {
+      "path": "changeAction",
+      "kind": "action"
+    },
+    {
+      "path": "checks",
+      "kind": "checks"
+    },
+    {
+      "path": "disabled",
+      "kind": "dynamic"
+    },
+    {
+      "path": "enterAction",
+      "kind": "action"
+    },
+    {
+      "path": "error",
+      "kind": "dynamic"
+    },
+    {
+      "path": "escapeAction",
+      "kind": "action"
+    },
+    {
+      "path": "excludeFromSubmit",
+      "kind": "literal"
+    },
+    {
+      "path": "hideLabel",
+      "kind": "literal"
+    },
+    {
+      "path": "hint",
+      "kind": "dynamic"
+    },
+    {
+      "path": "label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "readOnly",
+      "kind": "dynamic"
+    },
+    {
+      "path": "required",
+      "kind": "literal"
+    },
+    {
+      "path": "value",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Table": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "bulkAction",
+      "kind": "action"
+    },
+    {
+      "path": "bulkMenu.*.confirmation.buttons.*.action",
+      "kind": "action"
+    },
+    {
+      "path": "bulkMenu.*.confirmation.buttons.*.confirm",
+      "kind": "literal"
+    },
+    {
+      "path": "bulkMenu.*.confirmation.buttons.*.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "bulkMenu.*.confirmation.buttons.*.position",
+      "kind": "literal"
+    },
+    {
+      "path": "bulkMenu.*.confirmation.buttons.*.variant",
+      "kind": "literal"
+    },
+    {
+      "path": "bulkMenu.*.confirmation.text",
+      "kind": "dynamic"
+    },
+    {
+      "path": "bulkMenu.*.confirmation.title",
+      "kind": "dynamic"
+    },
+    {
+      "path": "bulkMenu.*.icon",
+      "kind": "literal"
+    },
+    {
+      "path": "bulkMenu.*.id",
+      "kind": "literal"
+    },
+    {
+      "path": "bulkMenu.*.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "bulkMenu.*.tone",
+      "kind": "literal"
+    },
+    {
+      "path": "clickFilterColumns",
+      "kind": "literal"
+    },
+    {
+      "path": "clickableColumns",
+      "kind": "literal"
+    },
+    {
+      "path": "columnLayout",
+      "kind": "dynamic"
+    },
+    {
+      "path": "columns",
+      "kind": "dynamic"
+    },
+    {
+      "path": "columns.*.align",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.canBeCopied",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.cell",
+      "kind": "childId"
+    },
+    {
+      "path": "columns.*.clickable",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.copyOnly",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.currency",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.decimalPlaces",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.defaultTone",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.filterOptions",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.filterWidget",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.filterable",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.grow",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.key",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.showSeconds",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.sortable",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.title",
+      "kind": "dynamic"
+    },
+    {
+      "path": "columns.*.toneMap",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.type",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.unshowable",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.visible",
+      "kind": "literal"
+    },
+    {
+      "path": "columns.*.width",
+      "kind": "literal"
+    },
+    {
+      "path": "createAction",
+      "kind": "action"
+    },
+    {
+      "path": "createLabel",
+      "kind": "dynamic"
+    },
+    {
+      "path": "defaultSorting.*.dir",
+      "kind": "literal"
+    },
+    {
+      "path": "defaultSorting.*.key",
+      "kind": "literal"
+    },
+    {
+      "path": "emptyText",
+      "kind": "dynamic"
+    },
+    {
+      "path": "filterRowAction",
+      "kind": "action"
+    },
+    {
+      "path": "filterRowToggle",
+      "kind": "literal"
+    },
+    {
+      "path": "filterable",
+      "kind": "literal"
+    },
+    {
+      "path": "loading",
+      "kind": "dynamic"
+    },
+    {
+      "path": "maxHeight",
+      "kind": "literal"
+    },
+    {
+      "path": "mode",
+      "kind": "literal"
+    },
+    {
+      "path": "pageSize",
+      "kind": "literal"
+    },
+    {
+      "path": "pageSizeOptions",
+      "kind": "literal"
+    },
+    {
+      "path": "paginated",
+      "kind": "literal"
+    },
+    {
+      "path": "pinnedColumnCount",
+      "kind": "literal"
+    },
+    {
+      "path": "predefinedFilters",
+      "kind": "literal"
+    },
+    {
+      "path": "query",
+      "kind": "dynamic"
+    },
+    {
+      "path": "queryAction",
+      "kind": "action"
+    },
+    {
+      "path": "reorderable",
+      "kind": "literal"
+    },
+    {
+      "path": "resizable",
+      "kind": "literal"
+    },
+    {
+      "path": "rowAction",
+      "kind": "action"
+    },
+    {
+      "path": "rowActions.*.action",
+      "kind": "action"
+    },
+    {
+      "path": "rowActions.*.icon",
+      "kind": "literal"
+    },
+    {
+      "path": "rowActions.*.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "rowActions.*.tone",
+      "kind": "literal"
+    },
+    {
+      "path": "rowCount",
+      "kind": "dynamic"
+    },
+    {
+      "path": "rowCountCapped",
+      "kind": "dynamic"
+    },
+    {
+      "path": "rowKey",
+      "kind": "literal"
+    },
+    {
+      "path": "rowMenu.*.confirmation.buttons.*.action",
+      "kind": "action"
+    },
+    {
+      "path": "rowMenu.*.confirmation.buttons.*.confirm",
+      "kind": "literal"
+    },
+    {
+      "path": "rowMenu.*.confirmation.buttons.*.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "rowMenu.*.confirmation.buttons.*.position",
+      "kind": "literal"
+    },
+    {
+      "path": "rowMenu.*.confirmation.buttons.*.variant",
+      "kind": "literal"
+    },
+    {
+      "path": "rowMenu.*.confirmation.text",
+      "kind": "dynamic"
+    },
+    {
+      "path": "rowMenu.*.confirmation.title",
+      "kind": "dynamic"
+    },
+    {
+      "path": "rowMenu.*.icon",
+      "kind": "literal"
+    },
+    {
+      "path": "rowMenu.*.id",
+      "kind": "literal"
+    },
+    {
+      "path": "rowMenu.*.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "rowMenu.*.tone",
+      "kind": "literal"
+    },
+    {
+      "path": "rowMenuAction",
+      "kind": "action"
+    },
+    {
+      "path": "rows",
+      "kind": "dynamic"
+    },
+    {
+      "path": "searchPlaceholder",
+      "kind": "dynamic"
+    },
+    {
+      "path": "selectable",
+      "kind": "literal"
+    },
+    {
+      "path": "selection",
+      "kind": "dynamic"
+    },
+    {
+      "path": "showColumnSelector",
+      "kind": "literal"
+    },
+    {
+      "path": "showFilterRow",
+      "kind": "dynamic"
+    },
+    {
+      "path": "showSearch",
+      "kind": "literal"
+    },
+    {
+      "path": "sortable",
+      "kind": "literal"
+    },
+    {
+      "path": "stickyHeader",
+      "kind": "literal"
+    },
+    {
+      "path": "title",
+      "kind": "dynamic"
+    },
+    {
+      "path": "toolbar",
+      "kind": "childId"
+    },
+    {
+      "path": "unhideableColumns",
+      "kind": "literal"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Tabs": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "changeAction",
+      "kind": "action"
+    },
+    {
+      "path": "dropAction",
+      "kind": "action"
+    },
+    {
+      "path": "dropGroups",
+      "kind": "literal"
+    },
+    {
+      "path": "keepMounted",
+      "kind": "literal"
+    },
+    {
+      "path": "tabs.*.badge",
+      "kind": "dynamic"
+    },
+    {
+      "path": "tabs.*.child",
+      "kind": "childId"
+    },
+    {
+      "path": "tabs.*.icon",
+      "kind": "literal"
+    },
+    {
+      "path": "tabs.*.title",
+      "kind": "dynamic"
+    },
+    {
+      "path": "tabs.*.visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "value",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Text": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "align",
+      "kind": "literal"
+    },
+    {
+      "path": "text",
+      "kind": "dynamic"
+    },
+    {
+      "path": "tone",
+      "kind": "dynamic"
+    },
+    {
+      "path": "truncate",
+      "kind": "literal"
+    },
+    {
+      "path": "variant",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "TextField": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "autofocus",
+      "kind": "literal"
+    },
+    {
+      "path": "changeAction",
+      "kind": "action"
+    },
+    {
+      "path": "checks",
+      "kind": "checks"
+    },
+    {
+      "path": "disabled",
+      "kind": "dynamic"
+    },
+    {
+      "path": "enterAction",
+      "kind": "action"
+    },
+    {
+      "path": "enterBehavior",
+      "kind": "literal"
+    },
+    {
+      "path": "error",
+      "kind": "dynamic"
+    },
+    {
+      "path": "escapeAction",
+      "kind": "action"
+    },
+    {
+      "path": "excludeFromSubmit",
+      "kind": "literal"
+    },
+    {
+      "path": "hideLabel",
+      "kind": "literal"
+    },
+    {
+      "path": "hint",
+      "kind": "dynamic"
+    },
+    {
+      "path": "icon",
+      "kind": "literal"
+    },
+    {
+      "path": "inputType",
+      "kind": "literal"
+    },
+    {
+      "path": "label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "maxLength",
+      "kind": "literal"
+    },
+    {
+      "path": "placeholder",
+      "kind": "dynamic"
+    },
+    {
+      "path": "plain",
+      "kind": "literal"
+    },
+    {
+      "path": "readOnly",
+      "kind": "dynamic"
+    },
+    {
+      "path": "required",
+      "kind": "literal"
+    },
+    {
+      "path": "rows",
+      "kind": "literal"
+    },
+    {
+      "path": "selectAllOnFocus",
+      "kind": "literal"
+    },
+    {
+      "path": "shortcut",
+      "kind": "literal"
+    },
+    {
+      "path": "value",
+      "kind": "dynamic"
+    },
+    {
+      "path": "valueAction",
+      "kind": "action"
+    },
+    {
+      "path": "variant",
+      "kind": "literal"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Toaster": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "duration",
+      "kind": "literal"
+    },
+    {
+      "path": "items",
+      "kind": "dynamic"
+    },
+    {
+      "path": "position",
+      "kind": "literal"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Toolbar": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "children",
+      "kind": "childList"
+    },
+    {
+      "path": "end",
+      "kind": "childList"
+    },
+    {
+      "path": "search",
+      "kind": "dynamic"
+    },
+    {
+      "path": "searchAction",
+      "kind": "action"
+    },
+    {
+      "path": "searchPlaceholder",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "TopBar": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "account.company.changeAction",
+      "kind": "action"
+    },
+    {
+      "path": "account.company.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "account.company.options",
+      "kind": "dynamic"
+    },
+    {
+      "path": "account.company.value",
+      "kind": "dynamic"
+    },
+    {
+      "path": "account.detail",
+      "kind": "dynamic"
+    },
+    {
+      "path": "account.imageUrl",
+      "kind": "dynamic"
+    },
+    {
+      "path": "account.items.*.action",
+      "kind": "action"
+    },
+    {
+      "path": "account.items.*.icon",
+      "kind": "literal"
+    },
+    {
+      "path": "account.items.*.id",
+      "kind": "literal"
+    },
+    {
+      "path": "account.items.*.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "account.login",
+      "kind": "dynamic"
+    },
+    {
+      "path": "account.name",
+      "kind": "dynamic"
+    },
+    {
+      "path": "account.signOut.action",
+      "kind": "action"
+    },
+    {
+      "path": "account.signOut.id",
+      "kind": "literal"
+    },
+    {
+      "path": "account.signOut.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "bordered",
+      "kind": "literal"
+    },
+    {
+      "path": "center",
+      "kind": "childList"
+    },
+    {
+      "path": "centerCollapse",
+      "kind": "literal"
+    },
+    {
+      "path": "end",
+      "kind": "childList"
+    },
+    {
+      "path": "height",
+      "kind": "literal"
+    },
+    {
+      "path": "homeAction",
+      "kind": "action"
+    },
+    {
+      "path": "locale",
+      "kind": "dynamic"
+    },
+    {
+      "path": "localeChangeAction",
+      "kind": "action"
+    },
+    {
+      "path": "logo.icon",
+      "kind": "literal"
+    },
+    {
+      "path": "logo.imageUrl",
+      "kind": "dynamic"
+    },
+    {
+      "path": "narrowHidden",
+      "kind": "literal"
+    },
+    {
+      "path": "showConnectionStatus",
+      "kind": "literal"
+    },
+    {
+      "path": "showLocaleToggle",
+      "kind": "literal"
+    },
+    {
+      "path": "showSidebarTrigger",
+      "kind": "literal"
+    },
+    {
+      "path": "showThemeToggle",
+      "kind": "literal"
+    },
+    {
+      "path": "start",
+      "kind": "childList"
+    },
+    {
+      "path": "themeChangeAction",
+      "kind": "action"
+    },
+    {
+      "path": "timeZone",
+      "kind": "dynamic"
+    },
+    {
+      "path": "title",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Video": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "posterUrl",
+      "kind": "dynamic"
+    },
+    {
+      "path": "url",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    }
+  ],
+  "Window": [
+    {
+      "path": "accessibility.description",
+      "kind": "dynamic"
+    },
+    {
+      "path": "accessibility.label",
+      "kind": "dynamic"
+    },
+    {
+      "path": "autoFit",
+      "kind": "literal"
+    },
+    {
+      "path": "child",
+      "kind": "childId"
+    },
+    {
+      "path": "closable",
+      "kind": "literal"
+    },
+    {
+      "path": "closeAction",
+      "kind": "action"
+    },
+    {
+      "path": "height",
+      "kind": "literal"
+    },
+    {
+      "path": "minHeight",
+      "kind": "literal"
+    },
+    {
+      "path": "minWidth",
+      "kind": "literal"
+    },
+    {
+      "path": "modal",
+      "kind": "literal"
+    },
+    {
+      "path": "open",
+      "kind": "dynamic"
+    },
+    {
+      "path": "state",
+      "kind": "dynamic"
+    },
+    {
+      "path": "title",
+      "kind": "dynamic"
+    },
+    {
+      "path": "visible",
+      "kind": "dynamic"
+    },
+    {
+      "path": "weight",
+      "kind": "literal"
+    },
+    {
+      "path": "width",
+      "kind": "literal"
+    },
+    {
+      "path": "x",
+      "kind": "literal"
+    },
+    {
+      "path": "y",
+      "kind": "literal"
+    }
+  ]
+}

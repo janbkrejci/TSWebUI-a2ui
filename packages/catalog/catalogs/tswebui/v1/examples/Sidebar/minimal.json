@@ -1,0 +1,42 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "sidebar",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "sidebar",
+      "components": [
+        {
+          "id": "root",
+          "component": "AppShell",
+          "content": "main",
+          "sidebar": "nav"
+        },
+        {
+          "id": "main",
+          "component": "Text",
+          "text": "Orders"
+        },
+        {
+          "id": "nav",
+          "component": "Sidebar",
+          "items": [
+            {
+              "id": "home",
+              "label": "Home"
+            },
+            {
+              "id": "orders",
+              "label": "Orders"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

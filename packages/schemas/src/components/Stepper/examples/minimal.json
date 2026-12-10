@@ -1,0 +1,22 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "stepper",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "stepper",
+      "components": [
+        {
+          "id": "root",
+          "component": "Stepper",
+          "steps": [{ "title": "Cart" }, { "title": "Shipping" }, { "title": "Payment" }]
+        }
+      ]
+    }
+  }
+]

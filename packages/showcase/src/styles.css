@@ -1,0 +1,6 @@
+/* The design tokens and base styles of the catalog; the package sources are scanned for classes. */
+@import "@tswebui/catalog/styles/globals.css";
+@source "../../catalog/src";
+@source "../../renderer/src";
+@source "../../react/src";
+@source ".";

@@ -1,0 +1,231 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "top-bar",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "top-bar",
+      "components": [
+        {
+          "id": "root",
+          "component": "AppShell",
+          "content": "main",
+          "topBar": "bar"
+        },
+        {
+          "id": "bar",
+          "component": "TopBar",
+          "title": {
+            "@path": "/app/title"
+          },
+          "logo": {
+            "imageUrl": {
+              "@path": "/app/logo"
+            },
+            "icon": "home"
+          },
+          "homeAction": {
+            "event": {
+              "name": "goHome"
+            }
+          },
+          "start": [
+            "crumb"
+          ],
+          "center": [
+            "search"
+          ],
+          "centerCollapse": true,
+          "end": [
+            "company",
+            "help"
+          ],
+          "narrowHidden": [
+            "company"
+          ],
+          "showSidebarTrigger": true,
+          "showThemeToggle": true,
+          "showLocaleToggle": true,
+          "locale": {
+            "@path": "/app/locale"
+          },
+          "timeZone": {
+            "@path": "/app/timeZone"
+          },
+          "height": 64,
+          "bordered": true,
+          "showConnectionStatus": true,
+          "themeChangeAction": {
+            "event": {
+              "name": "themeChanged",
+              "context": {
+                "theme": {
+                  "@call": "getTheme"
+                }
+              }
+            }
+          },
+          "localeChangeAction": {
+            "event": {
+              "name": "localeChanged",
+              "context": {
+                "locale": {
+                  "@call": "getLocale"
+                }
+              }
+            }
+          },
+          "account": {
+            "name": {
+              "@path": "/app/user/name"
+            },
+            "login": {
+              "@path": "/app/user/login"
+            },
+            "detail": {
+              "@path": "/app/user/roles"
+            },
+            "items": [
+              {
+                "id": "profile",
+                "label": "Profile",
+                "icon": "person",
+                "action": {
+                  "event": {
+                    "name": "openProfile"
+                  }
+                }
+              },
+              {
+                "id": "settings",
+                "label": "Settings",
+                "icon": "settings",
+                "action": {
+                  "event": {
+                    "name": "openSettings"
+                  }
+                }
+              }
+            ],
+            "company": {
+              "label": "Company",
+              "options": {
+                "@path": "/app/companies"
+              },
+              "value": {
+                "@path": "/app/company"
+              },
+              "changeAction": {
+                "event": {
+                  "name": "companyChanged"
+                }
+              }
+            },
+            "signOut": {
+              "id": "signOut",
+              "label": "Sign out",
+              "action": {
+                "event": {
+                  "name": "signOut"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "company",
+          "component": "Select",
+          "label": "Company",
+          "hideLabel": true,
+          "options": {
+            "@path": "/app/companies"
+          },
+          "value": {
+            "@path": "/app/company"
+          },
+          "changeAction": {
+            "event": {
+              "name": "companyChanged"
+            }
+          }
+        },
+        {
+          "id": "crumb",
+          "component": "Text",
+          "text": "Orders",
+          "variant": "caption"
+        },
+        {
+          "id": "search",
+          "component": "TextField",
+          "label": "Search",
+          "hideLabel": true,
+          "icon": "search",
+          "inputType": "search",
+          "placeholder": "Search",
+          "shortcut": "mod+k",
+          "value": {
+            "@path": "/app/query"
+          }
+        },
+        {
+          "id": "help",
+          "component": "Button",
+          "child": "helpLabel",
+          "variant": "borderless",
+          "action": {
+            "event": {
+              "name": "openHelp"
+            }
+          }
+        },
+        {
+          "id": "helpLabel",
+          "component": "Text",
+          "text": "Help"
+        },
+        {
+          "id": "main",
+          "component": "Text",
+          "text": "Main content"
+        }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "top-bar",
+      "path": "/",
+      "value": {
+        "app": {
+          "title": "TSWebUI",
+          "logo": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Crect width='8' height='8' rx='2' fill='%232563eb'/%3E%3Cpath d='M2 2.5h4M4 2.5v3.5' stroke='white' fill='none'/%3E%3C/svg%3E",
+          "query": "",
+          "user": {
+            "name": "Jana Nováková",
+            "login": "jana",
+            "roles": "Administrator, Sales"
+          },
+          "companies": [
+            {
+              "value": "1",
+              "label": "Acme s.r.o."
+            },
+            {
+              "value": "2",
+              "label": "Beta a.s."
+            }
+          ],
+          "company": "1",
+          "timeZone": "Europe/Prague"
+        }
+      }
+    }
+  }
+]

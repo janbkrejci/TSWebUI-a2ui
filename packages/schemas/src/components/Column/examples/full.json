@@ -1,0 +1,63 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "column",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "column",
+      "components": [
+        {
+          "id": "root",
+          "component": "Column",
+          "children": ["team", "guests"],
+          "justify": "start",
+          "align": "stretch",
+          "gap": "md",
+          "wrap": false,
+          "visible": { "@path": "/show" },
+          "@accessibility": { "label": "Contacts" }
+        },
+        {
+          "id": "team",
+          "component": "Column",
+          "children": ["alice", "bob"],
+          "gap": "sm",
+          "@accessibility": { "label": "Team" },
+          "dnd": {
+            "group": "contacts",
+            "moveAction": { "event": { "name": "moveContact" } },
+            "emptyText": "No contacts"
+          }
+        },
+        {
+          "id": "guests",
+          "component": "Column",
+          "children": ["carol"],
+          "gap": "sm",
+          "@accessibility": { "label": "Guests" },
+          "dnd": {
+            "group": "contacts",
+            "moveAction": { "event": { "name": "moveContact" } },
+            "emptyText": { "@path": "/emptyText" }
+          }
+        },
+        { "id": "alice", "component": "Text", "text": { "@path": "/people/alice" }, "weight": 1 },
+        { "id": "bob", "component": "Text", "text": "Bob" },
+        { "id": "carol", "component": "Text", "text": "Carol" }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "column",
+      "path": "/",
+      "value": { "show": true, "emptyText": "No guests", "people": { "alice": "Alice" } }
+    }
+  }
+]

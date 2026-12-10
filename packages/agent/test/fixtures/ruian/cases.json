@@ -1,0 +1,38 @@
+[
+  {
+    "id": "street",
+    "description": "Street address, část obce differs from obec, with okres",
+    "query": "Údolní 244/53 Brno",
+    "kod": 19153635
+  },
+  {
+    "id": "no-street",
+    "description": "No street, část obce differs from obec",
+    "query": "Jizerka 1 Kořenov",
+    "kod": 79650945
+  },
+  {
+    "id": "evidencni",
+    "description": "Číslo evidenční (TypCislaDomovniho 2), no street",
+    "query": "Slupečná č. ev. 1",
+    "kod": 8715793
+  },
+  {
+    "id": "letter",
+    "description": "Orientation number with a letter, část obce equal to obec",
+    "query": "Husova 906/5a Litovel",
+    "kod": 20644914
+  },
+  {
+    "id": "praha",
+    "description": "Prague address with obvod and no OkresNazev",
+    "query": "Na Petřinách 276/10",
+    "kod": 22282475
+  },
+  {
+    "id": "same-part",
+    "description": "No street, část obce equal to obec (č.p.)",
+    "query": "Kořenov č.p. 16",
+    "kod": 82983941
+  }
+]

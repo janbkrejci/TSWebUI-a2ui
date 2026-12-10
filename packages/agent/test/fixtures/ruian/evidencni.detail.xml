@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<VdpExportPrvku xmlns="urn:cz:isvs:ruian:schemas:VdpExportPrvku:v1" xmlns:ns2="urn:cz:isvs:ruian:schemas:CommonTypy:v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:cz:isvs:ruian:schemas:VdpExportPrvku:v1 https://vdp.cuzk.gov.cz/vdp/resources/schema/01/vdp/xsd/vdpExportPrvku/vdpExportPrvku.xsd">
+    <Zahlavi>
+        <Generovano>2026-10-26T18:28:42.644+01:00</Generovano>
+        <PocetPolozek>1</PocetPolozek>
+    </Zahlavi>
+    <PrvkyAdresniMisto>
+        <Podminky>
+            <Kod>8715793</Kod>
+        </Podminky>
+        <Zaznamy>
+            <AdresniMisto>
+                <Kod>8715793</Kod>
+                <TypCislaDomovniho>2</TypCislaDomovniho>
+                <CisloDomovni>1</CisloDomovni>
+                <CastObceKod>84310</CastObceKod>
+                <CastObceNazev>Slupečná</CastObceNazev>
+                <ObecKod>545597</ObecKod>
+                <ObecNazev>Lipno nad Vltavou</ObecNazev>
+                <OkresKod>3302</OkresKod>
+                <OkresNazev>Český Krumlov</OkresNazev>
+                <VolebniOkrsekKod>7241</VolebniOkrsekKod>
+                <VolebniOkrsekCislo>1</VolebniOkrsekCislo>
+                <Psc>38278</Psc>
+            </AdresniMisto>
+        </Zaznamy>
+    </PrvkyAdresniMisto>
+</VdpExportPrvku>

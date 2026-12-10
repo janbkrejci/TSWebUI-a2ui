@@ -1,0 +1,21 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "calendar",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "calendar",
+      "components": [
+        {
+          "id": "root",
+          "component": "Calendar"
+        }
+      ]
+    }
+  }
+]

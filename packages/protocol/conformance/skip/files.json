@@ -1,0 +1,6 @@
+{
+  "message_processor_v0_8.yaml": "protokol v0.8 odstranil přechod na A2UI 1.0; soubor zůstává vendorovaný pro hash test",
+  "validator_v0_8.yaml": "protokol v0.8 odstranil přechod na A2UI 1.0; soubor zůstává vendorovaný pro hash test",
+  "message_processor_v0_9.yaml": "protokol v0.9 odstranil přechod na A2UI 1.0; soubor zůstává vendorovaný pro hash test",
+  "validator_v0_9.yaml": "protokol v0.9 odstranil přechod na A2UI 1.0; soubor zůstává vendorovaný pro hash test"
+}

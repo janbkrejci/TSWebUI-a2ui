@@ -1,0 +1,21 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "address-autocomplete",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "address-autocomplete",
+      "components": [
+        {
+          "id": "root",
+          "component": "AddressAutocomplete"
+        }
+      ]
+    }
+  }
+]

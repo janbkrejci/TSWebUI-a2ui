@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<VdpExportPrvku xmlns="urn:cz:isvs:ruian:schemas:VdpExportPrvku:v1" xmlns:ns2="urn:cz:isvs:ruian:schemas:CommonTypy:v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:cz:isvs:ruian:schemas:VdpExportPrvku:v1 https://vdp.cuzk.gov.cz/vdp/resources/schema/01/vdp/xsd/vdpExportPrvku/vdpExportPrvku.xsd">
+    <Zahlavi>
+        <Generovano>2026-10-26T18:28:43.095+01:00</Generovano>
+        <PocetPolozek>1</PocetPolozek>
+    </Zahlavi>
+    <PrvkyAdresniMisto>
+        <Podminky>
+            <Kod>82983941</Kod>
+        </Podminky>
+        <Zaznamy>
+            <AdresniMisto>
+                <Kod>82983941</Kod>
+                <TypCislaDomovniho>1</TypCislaDomovniho>
+                <CisloDomovni>16</CisloDomovni>
+                <CastObceKod>408182</CastObceKod>
+                <CastObceNazev>Kořenov</CastObceNazev>
+                <ObecKod>563668</ObecKod>
+                <ObecNazev>Kořenov</ObecNazev>
+                <OkresKod>3504</OkresKod>
+                <OkresNazev>Jablonec nad Nisou</OkresNazev>
+                <VolebniOkrsekKod>15995</VolebniOkrsekKod>
+                <VolebniOkrsekCislo>2</VolebniOkrsekCislo>
+                <Psc>46849</Psc>
+            </AdresniMisto>
+        </Zaznamy>
+    </PrvkyAdresniMisto>
+</VdpExportPrvku>

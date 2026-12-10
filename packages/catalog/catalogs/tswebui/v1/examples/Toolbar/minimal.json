@@ -1,0 +1,39 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "toolbar",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "toolbar",
+      "components": [
+        {
+          "id": "root",
+          "component": "Toolbar",
+          "children": [
+            "add"
+          ]
+        },
+        {
+          "id": "add",
+          "component": "Button",
+          "child": "addLabel",
+          "action": {
+            "event": {
+              "name": "add"
+            }
+          }
+        },
+        {
+          "id": "addLabel",
+          "component": "Text",
+          "text": "Add"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "calendar",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "calendar",
+      "components": [
+        {
+          "id": "root",
+          "component": "Calendar",
+          "view": {
+            "@path": "/cal/view"
+          },
+          "date": {
+            "@path": "/cal/date"
+          },
+          "month": {
+            "@path": "/cal/month"
+          },
+          "events": {
+            "@path": "/cal/events"
+          },
+          "navigateAction": {
+            "event": {
+              "name": "calendarNavigate"
+            }
+          },
+          "openAction": {
+            "event": {
+              "name": "openEvent"
+            }
+          },
+          "createAction": {
+            "event": {
+              "name": "createEvent"
+            }
+          },
+          "maxVisible": 2,
+          "dayTotals": {
+            "@path": "/cal/totals"
+          },
+          "moreAction": {
+            "event": {
+              "name": "showDay"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "calendar",
+      "path": "/cal",
+      "value": {
+        "view": "month",
+        "date": "2026-02-11",
+        "month": "2026-02",
+        "totals": {
+          "2026-02-20": 9
+        },
+        "events": [
+          {
+            "id": "e1",
+            "date": "2026-02-02",
+            "title": "Sprint planning",
+            "tone": "info",
+            "start": "09:00",
+            "end": "10:30"
+          },
+          {
+            "id": "e2",
+            "date": "2026-02-11",
+            "title": "Release",
+            "tone": "success"
+          },
+          {
+            "id": "e3",
+            "date": "2026-02-11",
+            "title": "Retrospective",
+            "tone": "neutral",
+            "start": "13:00",
+            "end": "14:00"
+          },
+          {
+            "id": "e4",
+            "date": "2026-02-11",
+            "title": "Deadline",
+            "tone": "danger"
+          },
+          {
+            "id": "e5",
+            "date": "2026-02-11",
+            "title": "Review",
+            "tone": "warning"
+          },
+          {
+            "id": 6,
+            "date": "2026-02-20",
+            "title": "Team lunch"
+          }
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,154 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "lineItems",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "lineItems",
+      "components": [
+        {
+          "id": "root",
+          "component": "Form",
+          "dataPath": "/form",
+          "errors": { "@path": "/form_errors" },
+          "rows": [{ "items": [{ "child": "lines" }] }],
+          "footer": [{ "child": "save" }]
+        },
+        {
+          "id": "lines",
+          "component": "LineItems",
+          "label": "Invoice lines",
+          "value": { "@path": "/form/lines" },
+          "columns": [
+            {
+              "key": "item",
+              "title": "Item",
+              "type": "combobox",
+              "width": 160,
+              "required": true,
+              "options": { "@path": "/catalog/items" },
+              "searchAction": { "event": { "name": "searchItems" } },
+              "minQueryLength": 2
+            },
+            {
+              "key": "qty",
+              "title": "Quantity",
+              "type": "number",
+              "valueKind": "decimal",
+              "scale": 3,
+              "required": true,
+              "min": 0,
+              "width": "100px"
+            },
+            {
+              "key": "unit",
+              "title": "Unit",
+              "type": "select",
+              "options": [
+                { "label": "Piece", "value": "pcs" },
+                { "label": "Hour", "value": "h" },
+                { "label": "Kilogram", "value": "kg" }
+              ]
+            },
+            {
+              "key": "price",
+              "title": "Unit price",
+              "type": "money",
+              "currency": "CZK",
+              "scale": 2,
+              "required": true,
+              "min": 0,
+              "width": 140
+            },
+            { "key": "delivery", "title": "Delivery", "type": "date", "min": "2026-01-01" },
+            {
+              "key": "note",
+              "title": "Note",
+              "type": "text",
+              "max": 200,
+              "align": "start",
+              "width": 110
+            },
+            {
+              "key": "subtotal",
+              "title": "Subtotal",
+              "type": "readonly",
+              "format": "money",
+              "currency": "CZK",
+              "scale": 2
+            }
+          ],
+          "newRow": { "qty": "1.000", "unit": "pcs" },
+          "minRows": 1,
+          "maxRows": 20,
+          "reorderable": true,
+          "required": true,
+          "addLabel": "Add line",
+          "hint": "Subtotals are computed by the server.",
+          "changeAction": { "event": { "name": "linesChanged", "context": { "field": "lines" } } }
+        },
+        {
+          "id": "save",
+          "component": "Button",
+          "formRole": "submit",
+          "child": "saveLabel",
+          "action": { "event": { "name": "saveInvoice" } }
+        },
+        { "id": "saveLabel", "component": "Text", "text": "Save" }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "lineItems",
+      "path": "/",
+      "value": {
+        "catalog": {
+          "items": [
+            { "label": "Consulting", "value": "consulting" },
+            { "label": "Licence", "value": "licence" },
+            { "label": "Support", "value": "support" }
+          ]
+        },
+        "form": {
+          "lines": [
+            {
+              "item": "consulting",
+              "qty": "8.000",
+              "unit": "h",
+              "price": { "amount": "1500.00", "currency": "CZK" },
+              "delivery": "2026-03-01",
+              "note": "On site",
+              "subtotal": { "amount": "12000.00", "currency": "CZK" }
+            },
+            {
+              "item": "licence",
+              "qty": "120.000",
+              "unit": "pcs",
+              "price": { "amount": "990.00", "currency": "CZK" },
+              "delivery": null,
+              "note": null,
+              "subtotal": { "amount": "118800.00", "currency": "CZK" }
+            },
+            {
+              "item": "support",
+              "qty": "1.000",
+              "unit": "pcs",
+              "price": { "amount": "4500.00", "currency": "CZK" },
+              "delivery": "2026-04-15",
+              "note": "Annual",
+              "subtotal": { "amount": "4500.00", "currency": "CZK" }
+            }
+          ]
+        },
+        "form_errors": { "/form/lines/1/qty": "Only 100 licences are in stock." }
+      }
+    }
+  }
+]

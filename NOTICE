@@ -1,0 +1,10 @@
+TSWebUI-a2ui
+Copyright 2026 Jan B. Krejčí
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes software from the A2UI project
+(https://github.com/a2ui-project/a2ui), Copyright 2024 Google LLC, licensed under the
+Apache License, Version 2.0: the A2UI 1.0 specification files and JSON schemas
+(packages/protocol/schemas/a2ui) and the A2UI conformance suite
+(packages/protocol/conformance). Each vendored file keeps its upstream licence header.

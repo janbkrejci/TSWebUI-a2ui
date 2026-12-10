@@ -1,0 +1,74 @@
+[
+  {
+    "version": "1.0",
+    "createSurface": {
+      "surfaceId": "probe",
+      "catalogId": "https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json"
+    }
+  },
+  {
+    "version": "1.0",
+    "updateComponents": {
+      "surfaceId": "probe",
+      "components": [
+        {
+          "id": "root",
+          "component": "_Probe",
+          "label": { "@path": "/label" },
+          "value": { "@path": "/value" },
+          "@accessibility": { "label": "Probe field", "description": "Infrastructure probe" },
+          "weight": 1,
+          "visible": { "@path": "/visible" },
+          "@checks": [
+            {
+              "condition": { "@call": "required", "args": { "value": { "@path": "/value" } } },
+              "message": "Value is required"
+            }
+          ],
+          "required": true,
+          "disabled": false,
+          "readOnly": { "@path": "/readOnly" },
+          "placeholder": "Type here",
+          "hint": "A hint",
+          "error": { "@path": "/errors/value" },
+          "hideLabel": false,
+          "autofocus": false,
+          "changeAction": { "event": { "name": "probeChanged" } },
+          "enterBehavior": "next",
+          "enterAction": { "event": { "name": "probeEnter", "context": { "source": "enter" } } },
+          "escapeAction": { "event": { "name": "probeEscape" } },
+          "excludeFromSubmit": false,
+          "icon": "chevronDown",
+          "tone": "info",
+          "options": [
+            { "label": "A", "value": "a" },
+            { "label": { "@path": "/optionB" }, "value": 2, "disabled": true, "description": "B" }
+          ],
+          "child": "leaf",
+          "children": ["item"],
+          "count": { "@path": "/count" },
+          "tags": ["one", "two"],
+          "action": { "event": { "name": "probe" } }
+        },
+        { "id": "leaf", "component": "_Probe", "label": "Leaf" },
+        { "id": "item", "component": "_Probe", "label": "Item" }
+      ]
+    }
+  },
+  {
+    "version": "1.0",
+    "updateDataModel": {
+      "surfaceId": "probe",
+      "path": "/",
+      "value": {
+        "label": "Probe",
+        "value": "hello",
+        "visible": true,
+        "readOnly": false,
+        "errors": {},
+        "optionB": "B",
+        "count": 3
+      }
+    }
+  }
+]

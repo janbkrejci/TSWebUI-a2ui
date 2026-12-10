@@ -1,0 +1,51 @@
+{
+  "name": "tswebui-a2ui",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.14.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "lint": "biome ci .",
+    "format": "biome format --write .",
+    "typecheck": "tsc -b && tsc -b packages/catalog/scripts && tsc -p scripts/kit",
+    "test": "vitest run --coverage",
+    "perf": "TABLE_R5_STRICT=1 vitest run --project catalog packages/catalog/src/components/Table/Table.test.tsx -t R5",
+    "verify": "biome ci . && tsc -b && tsc -b packages/catalog/scripts && tsc -p scripts/kit && vitest run --coverage && node --experimental-strip-types packages/catalog/scripts/build-catalog.ts --check && vitest run --config packages/catalog/scripts/vitest.config.ts",
+    "catalog:build": "node --experimental-strip-types packages/catalog/scripts/build-catalog.ts",
+    "catalog:check": "node --experimental-strip-types packages/catalog/scripts/build-catalog.ts --check && vitest run --config packages/catalog/scripts/vitest.config.ts && git diff --exit-code skills/tswebui-a2ui/references",
+    "a2ui:validate": "node --experimental-strip-types packages/catalog/scripts/a2ui-validate.ts",
+    "kit:build": "node --experimental-strip-types scripts/kit/build.ts",
+    "kit:pack": "node --experimental-strip-types scripts/kit/pack.ts",
+    "kit:create": "node --experimental-strip-types scripts/kit/create.ts",
+    "kit:rehearse": "node --experimental-strip-types scripts/kit/rehearse.ts",
+    "kit:publish": "node --experimental-strip-types scripts/kit/publish.ts",
+    "kit:site": "node --experimental-strip-types scripts/kit/site.ts"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.0",
+    "@biomejs/biome": "2.5.15",
+    "@playwright/test": "1.64.1",
+    "@tailwindcss/vite": "4.3.3",
+    "@testing-library/dom": "10.4.2",
+    "@testing-library/jest-dom": "7.0.1",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/user-event": "14.6.8",
+    "@types/node": "22.20.5",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@types/react-syntax-highlighter": "15.5.13",
+    "@vitest/coverage-v8": "5.0.5",
+    "axe-core": "4.14.0",
+    "eventsource": "5.1.3",
+    "jsdom": "30.1.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.3.4",
+    "vitest": "5.0.5",
+    "vitest-axe": "0.1.0"
+  }
+}
