@@ -1,6 +1,6 @@
 {
   "name": "@tswebui/renderer",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "private": true,
   "description": "DOM-free A2UI 1.0 rendering engine with a thin React adapter.",
   "keywords": ["a2ui", "tswebui", "generative-ui", "agent-ui", "renderer", "react"],

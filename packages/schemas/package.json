@@ -1,6 +1,6 @@
 {
   "name": "@tswebui/schemas",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "private": true,
   "description": "Component schemas, the catalog build and message validation of the TSWebUI A2UI catalog, without React.",
   "keywords": ["a2ui", "tswebui", "generative-ui", "agent-ui", "schema", "catalog", "typebox"],

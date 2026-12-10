@@ -1,6 +1,6 @@
 {
   "name": "@tswebui/agent",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "private": true,
   "description": "Server-side kit for A2UI agents: sessions, message builders, blueprints and a Hono HTTP adapter.",
   "keywords": ["a2ui", "tswebui", "generative-ui", "agent-ui", "agent", "server", "hono", "sse"],

@@ -1,5 +1,4 @@
 import { act, renderHook } from "@testing-library/react"
-import { browserTimeZone } from "@tswebui/schemas/runtime/zoned"
 import { describe, expect, it, vi } from "vitest"
 import {
   createTimeZoneStore,
@@ -48,8 +47,9 @@ describe("createTimeZoneStore", () => {
 
 describe("the app-wide store and useTimeZone", () => {
   it("follows setTimeZone", () => {
+    // The catalog project shares module state across files (isolate: false), and other files
+    // stub TZ, so the app-wide zone here need not be this process's browserTimeZone().
     const initial = getTimeZone()
-    expect(initial).toBe(browserTimeZone())
     const zone = initial === "Asia/Tokyo" ? "America/New_York" : "Asia/Tokyo"
     const cb = vi.fn()
     const off = subscribeTimeZone(cb)

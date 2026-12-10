@@ -21,12 +21,13 @@ that install them. The format follows [Keep a Changelog](https://keepachangelog.
 
 ## [Unreleased]
 
-## [0.2.1] - 2026-12-10
+## [0.2.2] - 2026-12-10
 
 ### Changed
 
 - The packages are published to npmjs.org through npm trusted publishing (OIDC from GitHub
-  Actions) instead of a token. Their code is the same as in 0.2.0.
+  Actions) instead of a token. Their code is the same as in 0.2.0. Version 0.2.1 was tagged but
+  never published: a test that depended on the order of test files failed in CI.
 
 ## [0.2.0] - 2026-12-10
 
