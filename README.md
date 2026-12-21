@@ -1,5 +1,10 @@
 # TSWebUI-a2ui
 
+[![npm](https://img.shields.io/npm/v/@tswebui/react)](https://www.npmjs.com/package/@tswebui/react)
+[![CI](https://github.com/janbkrejci/TSWebUI-a2ui/actions/workflows/ci.yml/badge.svg)](https://github.com/janbkrejci/TSWebUI-a2ui/actions/workflows/ci.yml)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+[![Showcase](https://img.shields.io/badge/showcase-GitHub%20Pages-blue)](https://janbkrejci.github.io/TSWebUI-a2ui/showcase/)
+
 TSWebUI-a2ui is a client and a component catalog for the [A2UI 1.0](https://a2ui.org) protocol.
 The agent, in the browser or on a server, sends the whole user interface as A2UI messages. The
 client renders it with the TSWebUI components and sends the user's events back. The client
@@ -74,7 +79,7 @@ The templates are in [`templates/client-only`](templates/client-only/) and
 
 ## Links
 
-- Showcase of every component: <https://janbkrejci.github.io/TSWebUI-a2ui/>
+- Showcase of every component: <https://janbkrejci.github.io/TSWebUI-a2ui/showcase/>
 - Catalog id: `https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/catalog.json`.
   Next to it: [`llms.txt`](https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/llms.txt),
   [`rules.txt`](https://janbkrejci.github.io/TSWebUI-a2ui/catalogs/tswebui/v1/rules.txt) and

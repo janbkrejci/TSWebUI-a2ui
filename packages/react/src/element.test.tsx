@@ -43,7 +43,8 @@ describe("<tswebui-app>", () => {
     await act(async () => {
       document.body.append(element)
     })
-    await waitFor(() => expect(network.requests.length).toBeGreaterThan(0))
+    // Mounting the element loads the client; under a loaded full run that takes over 1 s.
+    await waitFor(() => expect(network.requests.length).toBeGreaterThan(0), { timeout: 10_000 })
     expect(network.requests[0]?.url).toBe("/agent/sessions")
     expect(network.requests[0]?.body).toHaveProperty("path", "/orders")
     expect(element.querySelector("main")).not.toBeNull()
@@ -61,7 +62,8 @@ describe("<tswebui-app>", () => {
     await act(async () => {
       document.body.append(element)
     })
-    await waitFor(() => expect(network.requests.length).toBeGreaterThan(0))
+    // Mounting the element loads the client; under a loaded full run that takes over 1 s.
+    await waitFor(() => expect(network.requests.length).toBeGreaterThan(0), { timeout: 10_000 })
     expect(network.requests[0]?.url).toBe("/via-property/sessions")
   })
 })

@@ -16,6 +16,9 @@
  *    width, inside the viewport), and choosing an option of a Select inside keeps it open.
  * 7. AsideLayout: at 1680 px the panel stands right of the main area; at 1100 px it
  *    is below the main area (a live resize, no reload).
+ * 8. Control heights: the trigger of MultiSelect, ChoicePicker and RelationshipPicker with a
+ *    placeholder or one chip is `--control-height` high at 28, 32 and 36 px; wrapped chips
+ *    make it grow.
  *
  * Exits 1 on a failed check or a console error. Screenshots go to outDir (default: a temp directory).
  */
@@ -747,6 +750,118 @@ async function checkAsideLayout(context: BrowserContext): Promise<void> {
   await page.close()
 }
 
+/** 8. */
+async function checkControlHeights(context: BrowserContext): Promise<void> {
+  const names = RECORDS.map((r) => r.name)
+  const choices = (labels: readonly string[]) => labels.map((label) => ({ label, value: label }))
+  const multi = { component: "MultiSelect", options: names }
+  const choice = {
+    component: "ChoicePicker",
+    displayStyle: "checkbox",
+    variant: "multipleSelection",
+    options: choices(names),
+  }
+  const relation = {
+    component: "RelationshipPicker",
+    mode: "multiple",
+    options: RECORDS,
+    displayFields: ["name"],
+    maxChips: names.length,
+  }
+  const one = names.slice(0, 1)
+  const empty: Component[] = [
+    { id: "multi-empty", ...multi },
+    { id: "choice-empty", ...choice, value: [] },
+    { id: "relation-empty", ...relation, value: [] },
+  ]
+  const chip: Component[] = [
+    { id: "multi-chip", ...multi, value: one },
+    { id: "choice-chip", ...choice, value: one },
+    { id: "relation-chip", ...relation, value: [1] },
+  ]
+  // The popover of a single choice: without `filterable` it is a Select.
+  const single: Component = {
+    id: "choice-single",
+    ...choice,
+    variant: "mutuallyExclusive",
+    filterable: true,
+    value: one,
+  }
+  const wrapped: Component[] = [
+    { id: "multi-wrapped", ...multi, value: names },
+    { id: "choice-wrapped", ...choice, value: names },
+    { id: "relation-wrapped", ...relation, value: RECORDS.map((r) => r.id) },
+  ]
+  const text: Component = { id: "text", component: "TextField", value: "" }
+  const fields = [text, ...empty, ...chip, single, ...wrapped]
+  where = "control heights"
+  const page = await open(context, [
+    { id: "root", component: "Column", children: fields.map((f) => f.id) },
+    ...fields.map((f) => ({ ...f, label: f.id })),
+  ])
+  await page
+    .locator("[data-field]")
+    .nth(fields.length - 1)
+    .waitFor()
+  await page.setViewportSize({ width: 600, height: 1200 })
+
+  type Control = { height: number; padding: string; chips: number }
+  const measure = async (height: number, spacing = ""): Promise<Record<string, Control>> => {
+    await page.evaluate(
+      ([control, unit]) => {
+        const { style } = document.documentElement
+        style.setProperty("--control-height", control)
+        if (unit === "") style.removeProperty("--spacing")
+        else style.setProperty("--spacing", unit)
+      },
+      [`${height}px`, spacing] as const
+    )
+    const controls = await page.locator("[data-field]").evaluateAll((elements) =>
+      elements.map((field) => {
+        const control = field.querySelector('[role="combobox"], input')
+        return {
+          field: field.getAttribute("data-field") ?? "",
+          height: control?.getBoundingClientRect().height ?? 0,
+          padding: control === null ? "" : getComputedStyle(control).paddingTop,
+          chips: control?.querySelectorAll("[data-chip]").length ?? 0,
+        }
+      })
+    )
+    return Object.fromEntries(
+      fields.flatMap(({ id }) => {
+        const control = controls.find((c) => c.field.endsWith(`-${id}`))
+        if (control === undefined) problem(`${id}: no such field`)
+        return control === undefined ? [] : [[id, control]]
+      })
+    )
+  }
+  const checkHeight = (measured: Record<string, Control>, { id }: Component, height: number) => {
+    const actual = measured[id]?.height ?? 0
+    check(near(actual, height, 1), `${id} is ${actual} px, not ${height}`)
+  }
+
+  for (const height of [28, 32, 36]) {
+    where = `control heights at ${height} px`
+    const measured = await measure(height)
+    for (const field of [text, ...empty, ...chip, single]) checkHeight(measured, field, height)
+    for (const { id } of empty) check(measured[id]?.chips === 0, `${id} has a chip`)
+    for (const { id } of chip) check(measured[id]?.chips === 1, `${id} has not one chip`)
+    for (const { id } of wrapped) {
+      const actual = measured[id]?.height ?? 0
+      check(actual > height + 10, `${id} did not grow: ${actual} px`)
+    }
+    // The default look.
+    if (height === 36)
+      for (const { id } of [...empty, ...chip])
+        check(measured[id]?.padding === "6px", `${id} has a padding of ${measured[id]?.padding}`)
+    await page.screenshot({ path: join(outDir, `control-heights-${height}.png`) })
+  }
+  where = "control heights at 28 px with a spacing of 6 px"
+  const spaced = await measure(28, "6px")
+  for (const field of [...empty, ...chip]) checkHeight(spaced, field, 28)
+  await page.close()
+}
+
 let server: ViteDevServer | undefined
 let browser: Browser | undefined
 try {
@@ -777,6 +892,7 @@ try {
   await run(() => checkFields(context, "error"))
   await run(() => checkRow(context))
   await run(() => checkDensity(context))
+  await run(() => checkControlHeights(context))
   await run(() => checkDialogs(context))
   await run(() => checkColumn(context))
   await run(() => checkPopoverAnchor(context))

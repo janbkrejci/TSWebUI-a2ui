@@ -49,7 +49,8 @@ afterAll(async () => {
   vi.unstubAllEnvs()
   await vite?.close()
   await new Promise((done) => upstream.close(done))
-  rmSync(cacheDir, { recursive: true, force: true })
+  // Vite may still be writing into its cache as it closes (ENOTEMPTY); rmSync retries that.
+  rmSync(cacheDir, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 })
 })
 
 it("answers with the addresses of the service", { timeout: 30_000 }, async () => {

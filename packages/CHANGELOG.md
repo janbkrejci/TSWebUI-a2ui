@@ -21,6 +21,14 @@ that install them. The format follows [Keep a Changelog](https://keepachangelog.
 
 ## [Unreleased]
 
+## [0.2.3] - 2026-12-21
+
+### Fixed
+
+- MultiSelect, ChoicePicker (its popover view) and RelationshipPicker are as high as the other
+  controls with a skin whose `controlHeight` is under 36 px: the vertical padding of the trigger
+  follows `--control-height`. The default look is unchanged.
+
 ## [0.2.2] - 2026-12-10
 
 ### Changed

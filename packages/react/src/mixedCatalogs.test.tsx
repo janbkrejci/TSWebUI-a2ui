@@ -24,7 +24,8 @@ async function show(components: readonly object[], catalogId?: string, validate 
     eventSource: network.eventSource,
   })
   render(<A2UIApp connection={connection} validate={validate} />)
-  await waitFor(() => expect(network.sources.length).toBeGreaterThan(0))
+  // The first render loads the catalog validator; under a loaded full run that takes over 1 s.
+  await waitFor(() => expect(network.sources.length).toBeGreaterThan(0), { timeout: 10_000 })
   await act(async () => network.latest().open())
   const surface = { surfaceId: "main", ...(catalogId === undefined ? {} : { catalogId }) }
   await emit({ createSurface: { ...surface, components } })
@@ -44,7 +45,7 @@ const root = (...children: string[]) => ({ id: "root", component: "Column", chil
 const basic = { "@catalogId": BASIC_CATALOG_ID }
 const badge = { id: "badge", component: "Badge", text: "Ours" }
 
-describe("mixed catalogs", () => {
+describe("mixed catalogs", { timeout: 20_000 }, () => {
   it("draws basic components on a TSWebUI surface", async () => {
     await show(
       [

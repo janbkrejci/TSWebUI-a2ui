@@ -91,7 +91,8 @@ describe("inProcessConnection", () => {
     }
     const user = userEvent.setup()
     render(<A2UIApp connection={inProcessConnection(agent)} />)
-    expect(await screen.findByText("Home")).toBeInTheDocument()
+    // The first render loads the client; under a loaded full run that takes over 1 s.
+    expect(await screen.findByText("Home", undefined, { timeout: 10_000 })).toBeInTheDocument()
     await user.click(screen.getByRole("button", { name: "Orders" }))
     expect(await screen.findByText("Page /orders")).toBeInTheDocument()
     expect(window.location.pathname).toBe("/orders")
@@ -280,7 +281,8 @@ describe("function calls", () => {
         })}
       />
     )
-    expect(await screen.findByText("Home")).toBeInTheDocument()
+    // The first render loads the client; under a loaded full run that takes over 1 s.
+    expect(await screen.findByText("Home", undefined, { timeout: 10_000 })).toBeInTheDocument()
     await expect(result).resolves.toBe("cs-CZ")
   })
 })

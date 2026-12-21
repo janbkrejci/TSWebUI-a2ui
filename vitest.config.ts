@@ -44,6 +44,9 @@ export default defineConfig({
         test: {
           name: "schemas",
           environment: "node",
+          // The catalog-wide lint tables take about 1 s idle and went past vitest's 5 s default
+          // under full-suite coverage load.
+          testTimeout: 30_000,
           include: ["packages/schemas/src/**/*.test.ts"],
         },
       },

@@ -2,6 +2,7 @@ import type { JsonValue } from "@tswebui/protocol/types"
 import type { WidgetProps } from "@tswebui/renderer/react"
 import type { MultiSelectDef } from "@tswebui/schemas/components/MultiSelect/schema"
 import { type KeyboardEvent, type ReactNode, useEffect, useMemo, useRef, useState } from "react"
+import { CHIPS_TRIGGER_CLASS } from "../../field/chipsTrigger"
 import { FieldShell } from "../../field/FieldShell"
 import { useFieldKeys } from "../../field/keys"
 import { useField } from "../../field/useField"
@@ -223,8 +224,8 @@ export function MultiSelect({ props, def, api }: WidgetProps<MultiSelectDef>): R
             onKeyDown={onTriggerKeyDown}
             onBlur={onTriggerBlur}
             className={cn(
-              "flex min-h-control w-full items-center justify-between rounded-md border border-input bg-background px-3 py-1.5 text-sm shadow-xs",
-              "focus-visible:border-ring focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50",
+              CHIPS_TRIGGER_CLASS,
+              "justify-between",
               !locked && "cursor-pointer hover:bg-accent dark:hover:bg-input/30",
               f.invalid && "border-destructive",
               f.disabled && "pointer-events-none opacity-50",

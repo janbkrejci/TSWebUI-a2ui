@@ -10,6 +10,7 @@ import type { RelationshipPickerDef } from "@tswebui/schemas/components/Relation
 import type { TableDef } from "@tswebui/schemas/components/Table/schema"
 import { Dialog as DialogPrimitive } from "radix-ui"
 import { type KeyboardEvent, type ReactNode, useEffect, useMemo, useRef, useState } from "react"
+import { CHIPS_TRIGGER_CLASS } from "../../field/chipsTrigger"
 import { FieldShell } from "../../field/FieldShell"
 import { useFieldKeys } from "../../field/keys"
 import { useField } from "../../field/useField"
@@ -425,8 +426,8 @@ export function RelationshipPicker({
       onKeyDown={onTriggerKeyDown}
       onBlur={onTriggerBlur}
       className={cn(
-        "flex min-h-control w-full items-center gap-2 rounded-md border border-input bg-background px-3 py-1.5 text-sm shadow-xs",
-        "focus-visible:border-ring focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50",
+        CHIPS_TRIGGER_CLASS,
+        "gap-2",
         !locked && "cursor-pointer hover:bg-accent dark:hover:bg-input/30",
         f.invalid && "border-destructive",
         f.disabled && "pointer-events-none opacity-50",

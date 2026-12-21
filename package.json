@@ -21,6 +21,7 @@
     "kit:create": "node --experimental-strip-types scripts/kit/create.ts",
     "kit:rehearse": "node --experimental-strip-types scripts/kit/rehearse.ts",
     "kit:publish": "node --experimental-strip-types scripts/kit/publish.ts",
+    "kit:release-notes": "node --experimental-strip-types scripts/kit/release-notes.ts",
     "kit:site": "node --experimental-strip-types scripts/kit/site.ts"
   },
   "devDependencies": {

@@ -54,7 +54,7 @@ In the public repository, under Settings → Pages, choose Source: **GitHub Acti
 
 1. Choose the version by the rules in the [changelog](../../packages/CHANGELOG.md).
 2. In the source repository, set it in `KIT_VERSION` (`scripts/kit/pack.ts`), in the `version` of the six `packages/*/package.json` and in the three `package.json` files under `templates/`.
-3. In `packages/CHANGELOG.md`, rename "Unreleased" to the version and add a new, empty "Unreleased" above it. The release refuses a version without its section in the changelog.
+3. In `packages/CHANGELOG.md`, rename "Unreleased" to the version and add a new, empty "Unreleased" above it. The release refuses a version without its section in the changelog. The section also becomes the text of the GitHub Release.
 4. Try the release. It publishes to a registry on your computer only:
 
    ```sh
@@ -71,7 +71,7 @@ In the public repository, under Settings → Pages, choose Source: **GitHub Acti
 6. The source repository's CI builds the packages and tries both templates as in step 4. Then it exports the public tree (`corepack pnpm kit:export <dir>` shows the same tree locally), commits it as "Release 0.2.0" on top of `main` of the public repository, tags the commit `v0.2.0` and pushes both with the deploy key. It refuses a version whose tag `v<version>` the public repository already has, and it never forces a push.
 7. In the public repository, the push starts three GitHub workflows:
    - `ci.yml` installs, runs `corepack pnpm verify` (lint, types, every package test, the catalog check), builds and packs the packages, tries both templates and builds the showcase. It also runs on every push and pull request.
-   - `release.yml`, on the tag `v0.2.0`, runs the checks of `ci.yml` and then publishes the six packages to npmjs.org with provenance (trusted publishing, no token). It skips a package whose version is already published.
+   - `release.yml`, on the tag `v0.2.0`, runs the checks of `ci.yml` and then publishes the six packages to npmjs.org with provenance (trusted publishing, no token). It skips a package whose version is already published. After publishing, it creates the GitHub Release `v0.2.0`, titled `0.2.0`, whose text is the section `[0.2.0]` of the changelog with the line `npm install @tswebui/react@0.2.0`; `corepack pnpm kit:release-notes 0.2.0` prints the same text locally. It leaves a release that already exists as it is.
    - `pages.yml`, on `main`, deploys the catalog, the showcase and the guides to GitHub Pages.
 
 ## Try the export locally
@@ -91,5 +91,6 @@ The folder must be empty or missing. The source repository's slow test does the 
 - The source repository's workflow failed before the push: nothing reached the public repository. Fix the cause and run the workflow again.
 - The public `release.yml` or `pages.yml` failed after the push: run the failed workflow again. The publish step skips the packages that are already published and never overwrites a version.
 - `release.yml` fails at publishing with a sign-in error (`ENEEDAUTH`, or a 404 on the publish): the package has no trusted publisher, or its repository or workflow differs from `janbkrejci/TSWebUI-a2ui` and `release.yml`. Fix the trusted publisher on npmjs.org, then run the workflow again; it skips the packages that are already published.
+- The GitHub Release step of `release.yml` fails (for example, the changelog has no section of the version): fix the cause and run the workflow again. The publish step skips the packages that are already published, and the release step skips a release that already exists.
 
 Never move a tag whose version is published, not even in part: the packages would come from different commits. Release a new version instead.
